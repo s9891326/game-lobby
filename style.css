@@ -1,0 +1,115 @@
+:root {
+  --wall: #FFC93C;
+  --skirting: #F2F6FF;
+  --ink: #1D2459;
+  --cabinet: 220px;
+  --row: 536px;     /* 一排的高度：牆＋地毯，整排重複 */
+  --carpet: 104px;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ink) url(carpet.svg);
+  color: var(--ink);
+  font: 500 16px/1.5 "Chiron GoRound TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+header { background: var(--wall); padding: 36px 24px 20px; text-align: center; }
+h1 { margin: 0; font-size: clamp(44px, 8vw, 84px); font-weight: 900; line-height: 1.1; letter-spacing: .06em; text-indent: .06em; }
+header p { margin: 8px 0 0; font-size: 18px; }
+#hall {
+  margin: 0;
+  padding: 0 16px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 22px;
+  background: repeating-linear-gradient(
+    var(--wall) 0 calc(var(--row) - var(--carpet) - 12px),
+    var(--skirting) 0 calc(var(--row) - var(--carpet)),
+    transparent 0 var(--row));
+}
+#hall li { width: var(--cabinet); height: var(--row); padding-bottom: 40px; display: flex; }
+
+.cabinet {
+  position: relative;
+  align-self: flex-end;
+  width: 100%;
+  height: 454px;
+  display: flex;
+  flex-direction: column;
+  border: 4px solid var(--ink);
+  border-radius: 16px 16px 4px 4px;
+  background: var(--paint);
+  color: #fff;
+  text-decoration: none;
+  transition: transform .15s;
+}
+/* 機台站在地毯上的影子 */
+.cabinet::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto -10px -14px;
+  height: 24px;
+  border-radius: 50%;
+  background: #0D1236;
+}
+#hall { position: relative; z-index: 0; }
+.marquee {
+  margin: 8px 8px 0;
+  padding: 8px 0;
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--paint);
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+}
+.screen { margin: 10px 8px 0; padding: 10px; border-radius: 6px; background: var(--ink); }
+.screen img { display: block; width: 100%; height: auto; border-radius: 6px; filter: brightness(.94); transition: filter .15s; }
+.panel {
+  margin: 12px -10px 0;
+  padding: 0 24px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 4px solid var(--ink);
+  border-radius: 8px;
+  background: #E3E9F7;
+}
+.panel i { border: 3px solid var(--ink); border-radius: 50%; }
+.stick { width: 24px; height: 24px; margin-right: auto; background: #FF5A47; transition: transform .15s; }
+.key { width: 18px; height: 18px; background: var(--wall); }
+.key:last-child { background: #3EC6B8; }
+.front { flex: 1; padding: 12px 14px 14px; display: flex; flex-direction: column; justify-content: space-between; }
+.players { align-self: flex-start; padding: 2px 10px; border-radius: 4px; background: var(--ink); font-size: 15px; }
+
+.cabinet:hover, .cabinet:focus-visible { transform: translateY(-6px); }
+.cabinet:hover img, .cabinet:focus-visible img { filter: none; }
+.cabinet:hover .stick, .cabinet:focus-visible .stick { transform: translateX(7px); }
+.cabinet:active { transform: none; }
+.cabinet:focus-visible { outline: 4px solid #fff; outline-offset: 4px; }
+
+@media (max-width: 520px) {
+  :root { --cabinet: calc(50% - 9px); --row: 436px; --carpet: 84px; }
+  header { padding: 28px 16px 12px; }
+  #hall { padding: 0 14px; column-gap: 18px; }
+  #hall li { padding-bottom: 32px; }
+  .cabinet { height: 376px; }
+  .marquee { margin: 6px 6px 0; font-size: clamp(20px, 6vw, 26px); }
+  .screen { margin: 8px 6px 0; padding: 6px; }
+  .panel { margin: 10px -7px 0; padding: 0 12px; gap: 6px; }
+  .front { padding: 10px; }
+  .about { font-size: 15px; }
+}
+/* 很窄的手機：一排一台 */
+@media (max-width: 339px) { :root { --cabinet: 220px; --row: 536px; } .cabinet { height: 454px; } }
+@media (prefers-reduced-motion: reduce) { .cabinet, .stick, .screen img { transition: none; } }
