@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" width="400" height="680">
+<defs>
+<linearGradient id="pao-tang-juan-juan-mint" x1="0" y1="0" x2="1" y2="0.25"><stop offset="0" stop-color="#C3F0DF"/><stop offset=".45" stop-color="#8FD6BC"/><stop offset="1" stop-color="#5FB096"/></linearGradient>
+<linearGradient id="pao-tang-juan-juan-taro" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#B296DE"/><stop offset=".55" stop-color="#8E6BC4"/><stop offset="1" stop-color="#6B4BA0"/></linearGradient>
+<radialGradient id="pao-tang-juan-juan-s1" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#D9C4F4"/><stop offset=".55" stop-color="#A583D4"/><stop offset="1" stop-color="#77569F"/></radialGradient>
+<radialGradient id="pao-tang-juan-juan-s2" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#F8DCA9"/><stop offset=".55" stop-color="#DBA45E"/><stop offset="1" stop-color="#AC7338"/></radialGradient>
+<radialGradient id="pao-tang-juan-juan-s3" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#FFF5B8"/><stop offset=".55" stop-color="#FFD83E"/><stop offset="1" stop-color="#E5A11E"/></radialGradient>
+<linearGradient id="pao-tang-juan-juan-syr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6A343"/><stop offset="1" stop-color="#B86A1E"/></linearGradient>
+<linearGradient id="pao-tang-juan-juan-crepe" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#FFF4DD"/><stop offset="1" stop-color="#E9CD9C"/></linearGradient>
+<clipPath id="pao-tang-juan-juan-art"><rect x="66" y="500" width="268" height="138" rx="16"/></clipPath>
+<g id="pao-tang-juan-juan-leaf"><path d="M0 0Q-18-2-17-14Q-9-13-8-9Q-14-25-2-27Q2-21 2-18Q8-28 16-21Q14-14 9-12Q18-14 19-6Q12 1 0 0Z" fill="#5DAF4A" stroke="#3A2338" stroke-width="3" stroke-linejoin="round"/><path d="M0-1L-2-18M0-2L-10-9M0-2L11-11" stroke="#B7E58C" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+<g id="pao-tang-juan-juan-nut"><path d="M-13 0Q-14-9-5-9Q0-9 2-6Q6-10 11-7Q16-3 12 4Q8 10 1 6Q-12 11-13 0Z" fill="#E2AC66" stroke="#3A2338" stroke-width="2.500" stroke-linejoin="round"/><path d="M-8-3q3-3 6-2" stroke="#FBE0B0" stroke-width="2.500" fill="none" stroke-linecap="round"/></g>
+</defs>
+<ellipse cx="200" cy="665" rx="180" ry="13" fill="#3A2338" opacity=".25"/>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- body: rounded ice cream stall -->
+<path d="M42 150Q42 100 100 100H300Q358 100 358 150L348 440H52Z" fill="url(#pao-tang-juan-juan-mint)" stroke-width="6"/>
+<path d="M40 472H360L348 640Q347 650 336 650H64Q53 650 52 640Z" fill="url(#pao-tang-juan-juan-mint)" stroke-width="6"/>
+<path d="M346 190L339 405M348 494L339 640" stroke="#4A957D" stroke-width="9" fill="none"/>
+<path d="M54 196L61 400M52 496L60 626" stroke="#E4FBF2" stroke-width="5" fill="none"/>
+<g fill="url(#pao-tang-juan-juan-taro)" stroke-width="5"><rect x="64" y="646" width="50" height="18" rx="8"/><rect x="286" y="646" width="50" height="18" rx="8"/></g>
+
+<!-- screen frame -->
+<rect x="54" y="184" width="292" height="227" rx="24" fill="url(#pao-tang-juan-juan-taro)" stroke-width="5"/>
+<rect x="62" y="192" width="276" height="211" rx="19" fill="#F2D29B" stroke-width="3"/>
+<rect x="70" y="200" width="260" height="195" rx="14" fill="#241529" stroke-width="4"/>
+
+<!-- name plate -->
+<rect x="48" y="96" width="304" height="86" rx="34" fill="url(#pao-tang-juan-juan-taro)" stroke-width="6"/>
+<rect x="60" y="104" width="280" height="68" rx="26" fill="#FFF6DF" stroke-width="3"/>
+
+<!-- scoops -->
+<g stroke-width="6">
+<path d="M58 94Q48 56 78 40Q92 18 122 27Q158 26 160 58Q172 74 162 94Z" fill="url(#pao-tang-juan-juan-s1)"/>
+<path d="M238 94Q228 74 240 58Q242 26 278 27Q308 18 322 40Q352 56 342 94Z" fill="url(#pao-tang-juan-juan-s3)"/>
+<path d="M136 94Q122 58 148 36Q160 6 200 9Q240 6 252 36Q278 58 264 94Z" fill="url(#pao-tang-juan-juan-s2)"/>
+</g>
+<g stroke="#fff" stroke-width="5" fill="none" opacity=".85"><path d="M82 56Q88 44 100 40"/><path d="M164 37Q172 24 188 21"/><path d="M262 46Q270 39 282 38"/></g>
+<g stroke="none"><g fill="#6B4BA0"><circle cx="112" cy="50" r="3.500"/><circle cx="92" cy="74" r="3"/><circle cx="135" cy="68" r="4"/></g><g fill="#8A5524"><circle cx="190" cy="54" r="3.500"/><circle cx="222" cy="30" r="3"/><circle cx="232" cy="68" r="4"/><circle cx="168" cy="70" r="3"/></g><g fill="#E08F12"><circle cx="290" cy="64" r="3.500"/><circle cx="314" cy="56" r="3"/><circle cx="268" cy="72" r="3"/></g></g>
+<!-- syrup over scoops -->
+<path d="M160 31Q184 6 216 11Q244 17 250 40Q246 52 238 46Q234 40 230 46Q228 68 219 66Q210 64 214 44Q204 32 194 40Q190 52 182 48Q176 40 172 38Q164 40 160 31Z" fill="url(#pao-tang-juan-juan-syr)" stroke-width="4"/>
+<path d="M186 19Q198 13 212 17" stroke="#FFD98F" stroke-width="4" fill="none"/>
+<use href="#pao-tang-juan-juan-leaf" transform="translate(252 38) rotate(35) scale(1.25)"/>
+<!-- wafer stick -->
+<path d="M110 36L86 8L98 4L124 30Z" fill="url(#pao-tang-juan-juan-s2)" stroke-width="4"/>
+<path d="M94 12l8-4M101 20l8-4M108 28l8-4" stroke="#8A5524" stroke-width="2.500" fill="none"/>
+<!-- tray rim with syrup drip -->
+<path d="M38 88Q38 77 50 77H350Q362 77 362 88V130Q362 140 353 140Q344 140 344 126Q345 104 334 100Q322 97 312 101Q300 107 290 100Q276 94 262 100H138Q126 94 112 100Q104 98 96 102Q88 109 80 101Q70 94 62 101Q56 106 57 122Q57 150 47 150Q38 150 38 138Z" fill="url(#pao-tang-juan-juan-syr)" stroke-width="5"/>
+<path d="M56 85H180M240 85H336" stroke="#FFD98F" stroke-width="4" fill="none"/>
+<path d="M45 108v28M353 108v18" stroke="#FFD98F" stroke-width="3.500" fill="none"/>
+<g fill="#FFF1C4" stroke="none"><circle cx="78" cy="92" r="2.500"/><circle cx="150" cy="93" r="3"/><circle cx="214" cy="90" r="2.500"/><circle cx="276" cy="92" r="3"/><circle cx="316" cy="89" r="2"/></g>
+
+<!-- side ornaments -->
+<g stroke-width="4"><circle cx="33" cy="250" r="17" fill="#FFF6DF"/><circle cx="367" cy="250" r="17" fill="#FFF6DF"/></g>
+<g fill="url(#pao-tang-juan-juan-s1)" stroke-width="2.500"><circle cx="33" cy="241" r="7"/><circle cx="42" cy="250" r="7"/><circle cx="33" cy="259" r="7"/><circle cx="24" cy="250" r="7"/><circle cx="367" cy="241" r="7"/><circle cx="376" cy="250" r="7"/><circle cx="367" cy="259" r="7"/><circle cx="358" cy="250" r="7"/></g>
+<g fill="#FFD83E" stroke-width="2.500"><circle cx="33" cy="250" r="5"/><circle cx="367" cy="250" r="5"/></g>
+
+<!-- hanging peanut garlands -->
+<path d="M33 268V372M367 268V372" stroke-width="3.500" fill="none"/>
+<use href="#pao-tang-juan-juan-nut" transform="translate(33 300) rotate(70) scale(1.35)"/><use href="#pao-tang-juan-juan-nut" transform="translate(33 340) rotate(112) scale(1.35)"/><use href="#pao-tang-juan-juan-nut" transform="translate(367 300) rotate(110) scale(1.35)"/><use href="#pao-tang-juan-juan-nut" transform="translate(367 340) rotate(68) scale(1.35)"/>
+<use href="#pao-tang-juan-juan-leaf" transform="translate(33 372) rotate(180)"/><use href="#pao-tang-juan-juan-leaf" transform="translate(367 372) rotate(180)"/>
+<!-- console -->
+<path d="M44 414H356L380 452H20Z" fill="#F6E3BE" stroke-width="6"/>
+<path d="M20 452H380V470Q380 484 366 484H34Q20 484 20 470Z" fill="url(#pao-tang-juan-juan-taro)" stroke-width="6"/>
+<path d="M52 421H348" stroke="#FFF6DF" stroke-width="4" fill="none"/>
+<path d="M36 460H364" stroke="#C3AAE8" stroke-width="4" fill="none"/>
+<g fill="#C98B4E" stroke="none"><circle cx="150" cy="430" r="2.500"/><circle cx="160" cy="444" r="2"/><circle cx="187" cy="427" r="2"/><circle cx="178" cy="440" r="3"/><circle cx="55" cy="443" r="2.500"/><circle cx="355" cy="444" r="2.500"/></g>
+<!-- joystick: scoop -->
+<ellipse cx="96" cy="439" rx="27" ry="9" fill="#5FB096" stroke-width="4"/>
+<path d="M92 439L88 410H99L102 439Z" fill="#E2AC66" stroke-width="3"/>
+<circle cx="92" cy="404" r="18" fill="url(#pao-tang-juan-juan-s1)" stroke-width="4"/>
+<path d="M82 398q4-7 11-7" stroke="#fff" stroke-width="4" fill="none"/>
+<g stroke-width="3.500">
+<ellipse cx="226" cy="440" rx="19" ry="10" fill="#6B4BA0"/><ellipse cx="226" cy="433" rx="19" ry="10" fill="#A583D4"/>
+<ellipse cx="274" cy="440" rx="19" ry="10" fill="#AC7338"/><ellipse cx="274" cy="433" rx="19" ry="10" fill="#DBA45E"/>
+<ellipse cx="322" cy="440" rx="19" ry="10" fill="#C99316"/><ellipse cx="322" cy="433" rx="19" ry="10" fill="#FFD83E"/>
+</g>
+<g stroke="#fff" stroke-width="3" fill="none"><path d="M215 431q3-3 8-4M263 431q3-3 8-4M311 431q3-3 8-4"/></g>
+<use href="#pao-tang-juan-juan-nut" x="131" y="437"/>
+
+<!-- front illustration -->
+<rect x="56" y="490" width="288" height="158" rx="24" fill="url(#pao-tang-juan-juan-taro)" stroke-width="5"/>
+<rect x="66" y="500" width="268" height="138" rx="16" fill="#FFF0C9" stroke-width="4"/>
+</g>
+<g clip-path="url(#pao-tang-juan-juan-art)">
+<g fill="#FFE2A0"><path d="M200 570L60 480H120ZM200 570L170 470H230ZM200 570L280 480H340ZM200 570L370 545V600ZM200 570L320 680H260ZM200 570L140 680H80ZM200 570L40 600V545Z"/></g>
+<circle cx="200" cy="570" r="68" fill="#C3F0DF"/>
+<path d="M66 624Q130 606 200 620T334 616V640H66Z" fill="#DBA45E"/>
+<g fill="#AC7338"><circle cx="100" cy="628" r="3"/><circle cx="132" cy="622" r="2.500"/><circle cx="254" cy="629" r="3"/><circle cx="290" cy="624" r="2.500"/><circle cx="310" cy="632" r="3"/><circle cx="170" cy="632" r="2.500"/></g>
+</g>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- peanut roll mascot -->
+<!-- arms -->
+<path d="M160 582Q136 586 126 562M240 582Q266 590 276 566" fill="none" stroke-width="12"/>
+<path d="M160 582Q136 586 126 562M240 582Q266 590 276 566" fill="none" stroke="#FFF4DD" stroke-width="4"/>
+<circle cx="125" cy="559" r="9" fill="#FFF4DD" stroke-width="4"/><circle cx="277" cy="563" r="9" fill="#FFF4DD" stroke-width="4"/>
+<path d="M182 624l-5 10h-10M218 624l5 10h10" fill="none" stroke-width="7"/>
+<!-- filling -->
+<g stroke-width="5">
+<circle cx="174" cy="532" r="21" fill="url(#pao-tang-juan-juan-s1)"/><circle cx="227" cy="532" r="21" fill="url(#pao-tang-juan-juan-s3)"/><circle cx="200" cy="522" r="23" fill="url(#pao-tang-juan-juan-s2)"/>
+</g>
+<g stroke="#fff" stroke-width="3.500" fill="none"><path d="M162 525q3-7 10-9M189 512q4-7 12-8M221 521q4-4 10-4"/></g>
+<use href="#pao-tang-juan-juan-leaf" transform="translate(211 511) rotate(20)"/>
+<!-- crepe -->
+<path d="M152 540Q170 550 188 542Q202 536 218 545Q235 551 248 540V610Q248 630 200 630Q152 630 152 610Z" fill="url(#pao-tang-juan-juan-crepe)" stroke-width="5.500"/>
+<path d="M248 556Q228 566 232 628" fill="none" stroke-width="3.500"/>
+<path d="M161 554V608" stroke="#fff" stroke-width="5" fill="none"/>
+<g fill="#C98B4E" stroke="none"><circle cx="168" cy="555" r="2.500"/><circle cx="178" cy="620" r="3"/><circle cx="160" cy="613" r="2"/><circle cx="228" cy="558" r="2.500"/><circle cx="241" cy="607" r="2.500"/><circle cx="210" cy="619" r="2"/><circle cx="197" cy="553" r="2"/></g>
+<!-- face -->
+<g fill="#3A2338" stroke="none"><ellipse cx="180" cy="579" rx="8.500" ry="11"/><ellipse cx="218" cy="579" rx="8.500" ry="11"/></g>
+<g fill="#fff" stroke="none"><circle cx="183" cy="575" r="3.800"/><circle cx="221" cy="575" r="3.800"/><circle cx="177" cy="584" r="1.800"/><circle cx="215" cy="584" r="1.800"/></g>
+<g fill="#FF9C8A" stroke="none"><ellipse cx="167" cy="594" rx="9" ry="5.500"/><ellipse cx="231" cy="594" rx="9" ry="5.500"/></g>
+<path d="M188 592Q199 613 210 592Z" fill="#A82B4E" stroke-width="3.500"/>
+<path d="M194 601q5-4 10 0q-5 4-10 0Z" fill="#FF9C8A" stroke="none"/>
+<!-- scattered peanuts and leaves -->
+<use href="#pao-tang-juan-juan-nut" transform="translate(98 612) rotate(-25) scale(1.4)"/>
+<use href="#pao-tang-juan-juan-nut" transform="translate(122 630) rotate(20) scale(1.1)"/>
+<use href="#pao-tang-juan-juan-nut" transform="translate(299 613) rotate(30) scale(1.45)"/>
+<use href="#pao-tang-juan-juan-nut" transform="translate(272 632) rotate(-15) scale(1.1)"/>
+<use href="#pao-tang-juan-juan-nut" transform="translate(92 524) rotate(40)"/>
+<use href="#pao-tang-juan-juan-nut" transform="translate(312 530) rotate(-35)"/>
+<use href="#pao-tang-juan-juan-leaf" transform="translate(96 572) rotate(-30)"/>
+<use href="#pao-tang-juan-juan-leaf" transform="translate(308 578) rotate(35)"/>
+<g fill="#fff" stroke-width="2"><path d="M128 514q2 7 9 9q-7 2-9 9q-2-7-9-9q7-2 9-9ZM272 507q2 6 8 8q-6 2-8 8q-2-6-8-8q6-2 8-8Z"/></g>
+</g>
+</svg>

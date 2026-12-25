@@ -1,14 +1,15 @@
-// 大廳的遊戲清單。加一款新遊戲：在這裡加一筆，再放一張 covers/<id>.webp（640×480）。
+// 大廳的遊戲清單。加一款新遊戲：在這裡加一筆，再放 covers/<id>.webp（640×480）
+// 和 art/cabinet-<id>.svg（機台造型，規格在 docs/ART.md）。
 // url 用相對路徑，指到同一個 GitHub Pages 帳號底下的其他 repo；別的網站就寫完整網址。
 export const games = [
   { id: 'shu-fu-duo-le', name: '舒服多了', url: '../shu-fu-duo-le/', color: '#1F7A55',
-    about: '洗車、撈金魚、數獨、接龍，178 款小遊戲。', players: '1 人' },
+    about: '洗車、數獨到接龍，178\u00a0款小遊戲。', players: '1 人' },
   { id: 'night-market-rumble', name: '夜市大亂鬥', url: '../night-market-rumble/', color: '#D5432F',
     about: '小吃高手搶攤位，闖關或互打都行。', players: '1–6 人連線' },
   { id: 'pao-tang-juan-juan', name: '刨糖捲捲', url: '../pao-tang-juan-juan/', color: '#7650B0',
     about: '顧花生捲冰淇淋攤，趕在客人發火前出餐。', players: '1–6 人連線' },
   { id: 'penguin-star', name: '企鵝之星', url: '../penguin_star/', color: '#1F63B5',
-    about: '企鵝警長甩套索，收服敵人、學牠們的能力。', players: '1 人' },
+    about: '企鵝警長甩套索，收服敵人學能力。', players: '1 人' },
   { id: 'bu-he-bu-san', name: '不合不散', url: '../bu-he-bu-san/', color: '#B81F4B',
     about: '全桌偷偷作答，答案一樣才上菜。', players: '2–12 人連線' },
 ];

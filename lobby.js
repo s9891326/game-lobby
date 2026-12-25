@@ -4,24 +4,22 @@ const make = (tag, className, text = '') =>
   Object.assign(document.createElement(tag), { className, textContent: text });
 
 document.getElementById('hall').append(...games.map((game) => {
-  const cabinet = make('a', 'cabinet');
-  cabinet.href = game.url;
-  cabinet.style.setProperty('--paint', game.color);
+  const link = make('a', '');
+  link.href = game.url;
 
-  const screen = make('span', 'screen');
-  const cover = make('img', '');
+  const cabinet = make('span', 'cabinet');
+  cabinet.style.backgroundImage = `url(art/cabinet-${game.id}.svg)`;
+  const name = make('strong', 'name', game.name);
+  name.style.color = game.color;
+  const cover = make('img', 'cover');
   Object.assign(cover, { src: `covers/${game.id}.webp`, alt: '', width: 640, height: 480 });
-  screen.append(cover);
+  cabinet.append(name, cover);
 
-  const panel = make('span', 'panel');
-  panel.setAttribute('aria-hidden', 'true');
-  panel.append(make('i', 'stick'), make('i', 'key'), make('i', 'key'), make('i', 'key'));
+  const info = make('span', 'info', game.about);
+  info.append(make('span', 'players', game.players));
 
-  const front = make('span', 'front');
-  front.append(make('span', 'about', game.about), make('span', 'players', game.players));
-
-  cabinet.append(make('strong', 'marquee', game.name), screen, panel, front);
+  link.append(cabinet, info);
   const item = make('li', '');
-  item.append(cabinet);
+  item.append(link);
   return item;
 }));

@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" width="400" height="680">
+<defs>
+<linearGradient id="night-market-rumble-red" x1="0" y1="0" x2="1" y2="0.2"><stop offset="0" stop-color="#F2705A"/><stop offset=".45" stop-color="#D9433B"/><stop offset="1" stop-color="#A82B36"/></linearGradient>
+<linearGradient id="night-market-rumble-pur" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#7A4E93"/><stop offset=".5" stop-color="#573373"/><stop offset="1" stop-color="#3C2254"/></linearGradient>
+<linearGradient id="night-market-rumble-yel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".5" stop-color="#FFD24A"/><stop offset="1" stop-color="#E99A2B"/></linearGradient>
+<linearGradient id="night-market-rumble-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CB8C58"/><stop offset=".55" stop-color="#A5673F"/><stop offset="1" stop-color="#7A4630"/></linearGradient>
+<radialGradient id="night-market-rumble-lan" cx=".35" cy=".35" r=".75"><stop offset="0" stop-color="#FFB27A"/><stop offset=".45" stop-color="#EE5340"/><stop offset="1" stop-color="#A82B36"/></radialGradient>
+<radialGradient id="night-market-rumble-crisp" cx=".36" cy=".3" r=".8"><stop offset="0" stop-color="#FFD36B"/><stop offset=".55" stop-color="#EE9B35"/><stop offset="1" stop-color="#C2661F"/></radialGradient>
+<radialGradient id="night-market-rumble-skin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#FFE6B8"/><stop offset="1" stop-color="#F4BC79"/></radialGradient>
+<clipPath id="night-market-rumble-art"><rect x="74" y="498" width="252" height="142" rx="16"/></clipPath>
+</defs>
+<ellipse cx="200" cy="665" rx="182" ry="13" fill="#3A2338" opacity=".25"/>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- cart posts -->
+<g fill="url(#night-market-rumble-wood)" stroke-width="5"><rect x="36" y="80" width="18" height="380" rx="5"/><rect x="346" y="80" width="18" height="380" rx="5"/></g>
+<!-- upper body -->
+<path d="M50 100H350V440H50Z" fill="url(#night-market-rumble-pur)" stroke-width="6"/>
+<path d="M60 186V404" stroke="#9C72B4" stroke-width="4" fill="none"/>
+<!-- lower body -->
+<path d="M44 474H356V636Q356 646 346 646H54Q44 646 44 636Z" fill="url(#night-market-rumble-red)" stroke-width="6"/>
+<g fill="url(#night-market-rumble-wood)" stroke-width="5"><rect x="84" y="646" width="30" height="18" rx="6"/><rect x="286" y="646" width="30" height="18" rx="6"/></g>
+
+<!-- screen frame -->
+<rect x="54" y="184" width="292" height="227" rx="24" fill="url(#night-market-rumble-red)" stroke-width="5"/>
+<rect x="62" y="192" width="276" height="211" rx="19" fill="url(#night-market-rumble-yel)" stroke-width="3"/>
+<rect x="70" y="200" width="260" height="195" rx="14" fill="#241529" stroke-width="4"/>
+
+<!-- name plate -->
+<rect x="48" y="96" width="304" height="86" rx="20" fill="url(#night-market-rumble-yel)" stroke-width="6"/>
+<rect x="60" y="104" width="280" height="68" rx="13" fill="#FFF6DF" stroke-width="3"/>
+
+<!-- awning -->
+<path d="M60 36H340L386 82H14Z" fill="#FFF6DF" stroke-width="6"/>
+<g fill="url(#night-market-rumble-red)" stroke-width="3.500">
+<path d="M60 36H100L76 82H14Z"/><path d="M140 36H180L169 82H138Z"/><path d="M220 36H260L262 82H231Z"/><path d="M300 36H340L386 82H324Z"/>
+</g>
+<g stroke-width="5">
+<path d="M14 82H76V84Q76 104 45 104Q14 104 14 84Z" fill="#D9433B"/>
+<path d="M76 82H138V84Q138 104 107 104Q76 104 76 84Z" fill="#FFF6DF"/>
+<path d="M138 82H200V84Q200 104 169 104Q138 104 138 84Z" fill="#D9433B"/>
+<path d="M200 82H262V84Q262 104 231 104Q200 104 200 84Z" fill="#FFF6DF"/>
+<path d="M262 82H324V84Q324 104 293 104Q262 104 262 84Z" fill="#D9433B"/>
+<path d="M324 82H386V84Q386 104 355 104Q324 104 324 84Z" fill="#FFF6DF"/>
+</g>
+<path d="M64 43H142" stroke="#fff" stroke-width="4" fill="none" opacity=".8"/>
+<!-- emblem: skewered sausages & steam -->
+<g fill="none" stroke="#FFF6DF" stroke-width="5"><path d="M138 26q-9-8 0-14t0-9"/><path d="M262 26q9-8 0-14t0-9"/></g>
+<path d="M118 48L162 22M282 48L238 22" stroke-width="9" fill="none"/>
+<path d="M118 48L162 22M282 48L238 22" stroke="#E8C08A" stroke-width="3" fill="none"/>
+<g stroke-width="4.500" fill="#C9503A"><rect x="112" y="27" width="48" height="19" rx="9.5" transform="rotate(-29 136 36.500)"/><rect x="240" y="27" width="48" height="19" rx="9.5" transform="rotate(29 264 36.500)"/></g>
+<path d="M122 37l20-11M258 26l20 11" stroke="#FFB27A" stroke-width="4" fill="none"/>
+<circle cx="200" cy="35" r="31" fill="url(#night-market-rumble-yel)" stroke-width="6"/>
+<circle cx="200" cy="35" r="24.500" fill="none" stroke="#FFF6DF" stroke-width="2.500"/>
+<path d="M179 57L223 13" fill="none" stroke-width="10"/><path d="M179 57L223 13" fill="none" stroke="#F3D29B" stroke-width="4"/>
+<g transform="rotate(-45 201 35)">
+<rect x="174" y="22" width="54" height="26" rx="13" fill="#C9433B" stroke-width="4.500"/>
+<path d="M186 25l7 15M199 25l7 15M212 25l7 15" fill="none" stroke="#FFB27A" stroke-width="4.500"/>
+<path d="M182 28q4-3 9-2" fill="none" stroke="#fff" stroke-width="3"/>
+</g>
+<!-- bulbs -->
+<path d="M58 58Q130 80 200 70Q270 80 342 58" fill="none" stroke-width="3"/>
+<g fill="#FFD978" stroke-width="3"><circle cx="86" cy="71" r="7"/><circle cx="124" cy="76" r="7"/><circle cx="163" cy="76" r="7"/><circle cx="237" cy="76" r="7"/><circle cx="276" cy="76" r="7"/><circle cx="314" cy="71" r="7"/></g>
+
+<!-- lanterns -->
+<path d="M32 102V122M368 102V122" stroke-width="3.500" fill="none"/>
+<g stroke-width="4.500" fill="url(#night-market-rumble-lan)"><ellipse cx="33" cy="147" rx="19" ry="23"/><ellipse cx="367" cy="147" rx="19" ry="23"/></g>
+<g stroke="#A82B36" stroke-width="2.500" fill="none"><path d="M33 127Q20 147 33 167M33 127Q46 147 33 167M367 127Q354 147 367 167M367 127Q380 147 367 167"/></g>
+<g fill="url(#night-market-rumble-yel)" stroke-width="3.500"><rect x="22" y="119" width="22" height="9" rx="3"/><rect x="22" y="167" width="22" height="9" rx="3"/><rect x="356" y="119" width="22" height="9" rx="3"/><rect x="356" y="167" width="22" height="9" rx="3"/></g>
+<path d="M29 177l-3 16M33 177v18M37 177l3 16M363 177l-3 16M367 177v18M371 177l3 16" stroke="#E99A2B" stroke-width="3" fill="none"/>
+
+<!-- hanging sausages (right) and corn (left) -->
+<path d="M366 222V246M34 222V250" stroke-width="3.500" fill="none"/>
+<g stroke-width="4" fill="#C9503A"><rect x="354" y="244" width="24" height="44" rx="12" transform="rotate(8 366 266)"/><rect x="353" y="290" width="24" height="44" rx="12" transform="rotate(-8 365 312)"/><rect x="355" y="336" width="24" height="42" rx="12" transform="rotate(7 367 357)"/></g>
+<path d="M361 255v17M359 300v17M363 346v16" stroke="#FFB27A" stroke-width="4" fill="none"/>
+<ellipse cx="34" cy="292" rx="17" ry="44" fill="url(#night-market-rumble-yel)" stroke-width="4.500"/>
+<path d="M28 254V328M40 254V328M19 272H49M17 290H51M18 308H50" stroke="#E99A2B" stroke-width="2.500" fill="none"/>
+<path d="M34 346Q12 332 17 290Q24 316 34 318Q44 316 51 290Q56 332 34 346Z" fill="#5DAF4A" stroke-width="4"/>
+<path d="M34 346V372" stroke="#E8C08A" stroke-width="6" fill="none"/>
+<!-- console counter -->
+<path d="M44 414H356L380 452H20Z" fill="url(#night-market-rumble-wood)" stroke-width="6"/>
+<path d="M20 452H380V470Q380 484 366 484H34Q20 484 20 470Z" fill="url(#night-market-rumble-yel)" stroke-width="6"/>
+<path d="M52 421H348" stroke="#E6AE76" stroke-width="4" fill="none"/>
+<path d="M50 433H140M250 440H346" stroke="#7A4630" stroke-width="2.500" fill="none"/>
+<g fill="#D9433B" stroke="none"><circle cx="50" cy="468" r="5"/><circle cx="86" cy="468" r="5"/><circle cx="122" cy="468" r="5"/><circle cx="158" cy="468" r="5"/><circle cx="194" cy="468" r="5"/><circle cx="230" cy="468" r="5"/><circle cx="266" cy="468" r="5"/><circle cx="302" cy="468" r="5"/><circle cx="338" cy="468" r="5"/></g>
+<!-- joystick: meatball skewer -->
+<ellipse cx="96" cy="439" rx="27" ry="9" fill="#3C2254" stroke-width="4"/>
+<path d="M97 439L90 404" stroke-width="10" fill="none"/><path d="M97 439L90 404" stroke="#E8C08A" stroke-width="3" fill="none"/>
+<circle cx="88" cy="403" r="17" fill="url(#night-market-rumble-crisp)" stroke-width="4"/>
+<path d="M79 397q4-6 11-6" stroke="#FFF1C4" stroke-width="4" fill="none"/>
+<g stroke-width="3.500">
+<ellipse cx="226" cy="440" rx="19" ry="10" fill="#8E2430"/><ellipse cx="226" cy="433" rx="19" ry="10" fill="#EE5340"/>
+<ellipse cx="274" cy="440" rx="19" ry="10" fill="#C77B1C"/><ellipse cx="274" cy="433" rx="19" ry="10" fill="#FFD24A"/>
+<ellipse cx="322" cy="440" rx="19" ry="10" fill="#3C2254"/><ellipse cx="322" cy="433" rx="19" ry="10" fill="#9C6BC0"/>
+</g>
+<g stroke="#FFF6DF" stroke-width="3" fill="none"><path d="M215 431q3-3 8-4M263 431q3-3 8-4M311 431q3-3 8-4"/></g>
+
+<!-- wheels -->
+<g stroke-width="5">
+<circle cx="47" cy="633" r="31" fill="url(#night-market-rumble-wood)"/><circle cx="353" cy="633" r="31" fill="url(#night-market-rumble-wood)"/>
+</g>
+<g stroke-width="3" fill="#5B3426"><circle cx="47" cy="633" r="20"/><circle cx="353" cy="633" r="20"/></g>
+<path d="M47 615V651M29 633H65M34 620L60 646M60 620L34 646M353 615V651M335 633H371M340 620L366 646M366 620L340 646" stroke="#E6AE76" stroke-width="4.500" fill="none"/>
+<g fill="#FFD24A" stroke-width="3.500"><circle cx="47" cy="633" r="8"/><circle cx="353" cy="633" r="8"/></g>
+
+<!-- front illustration frame -->
+<rect x="64" y="488" width="272" height="162" rx="24" fill="url(#night-market-rumble-yel)" stroke-width="5"/>
+<rect x="74" y="498" width="252" height="142" rx="16" fill="#573373" stroke-width="4"/>
+</g>
+<g clip-path="url(#night-market-rumble-art)">
+<g fill="#8B56A6"><path d="M190 566L20 470H80ZM190 566L140 440H200ZM190 566L280 440L340 450ZM190 566L390 510V550ZM190 566L380 640L330 690ZM190 566L200 700H140ZM190 566L40 660L20 610ZM190 566L10 560V520Z"/></g>
+<circle cx="180" cy="565" r="78" fill="#D9433B" opacity=".9"/><circle cx="180" cy="565" r="60" fill="#FFB25A"/>
+<g stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" fill="none"><path d="M84 514l28 14M80 558h24M88 620l26-14M318 520l-20 12M322 612l-22-8"/></g>
+</g>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(200 650) scale(.93) translate(-200 -650)">
+<!-- body -->
+<path d="M138 650Q134 610 156 604H206Q230 610 226 650" fill="url(#night-market-rumble-red)" stroke-width="5"/>
+<path d="M164 606L181 632L198 606Z" fill="#FFF6DF" stroke-width="3"/>
+<!-- back fist -->
+<path d="M148 620Q126 620 118 608" fill="none" stroke-width="18"/><path d="M148 620Q126 620 118 608" fill="none" stroke="#D9433B" stroke-width="9"/>
+<circle cx="112" cy="601" r="17" fill="url(#night-market-rumble-skin)" stroke-width="5"/>
+<path d="M104 593q8-4 14 0M103 602q8-4 14 0" stroke-width="3" fill="none"/>
+<!-- cutlet head -->
+<path d="M178 501Q193 494 204 503Q222 501 229 515Q246 521 242 539Q254 553 244 567Q250 586 233 592Q232 610 212 609Q200 621 184 614Q168 623 154 612Q134 615 129 598Q112 593 118 575Q106 562 118 549Q111 531 129 524Q130 507 150 508Q160 495 178 501Z" fill="url(#night-market-rumble-crisp)" stroke-width="6"/>
+<g fill="#FFDD85" stroke="none"><circle cx="141" cy="522" r="3.500"/><circle cx="155" cy="514" r="2.500"/><circle cx="226" cy="524" r="3"/><circle cx="127" cy="567" r="3"/><circle cx="232" cy="580" r="3.500"/><circle cx="163" cy="606" r="3"/></g>
+<g fill="#B4561A" stroke="none"><circle cx="135" cy="589" r="3"/><circle cx="215" cy="601" r="3"/><circle cx="236" cy="548" r="3"/></g>
+<!-- headband -->
+<path d="M122 537Q181 508 239 537L237 551Q181 525 123 552Z" fill="#D9433B" stroke-width="4"/>
+<path d="M125 544L98 533L104 548L96 560L124 551Z" fill="#D9433B" stroke-width="4"/>
+<circle cx="181" cy="529" r="6" fill="#FFF6DF" stroke-width="3"/>
+<!-- face -->
+<path d="M141 553L167 560M221 553L195 560" stroke-width="6" fill="none"/>
+<g fill="#3A2338" stroke="none"><ellipse cx="156" cy="574" rx="11" ry="13"/><ellipse cx="206" cy="574" rx="11" ry="13"/></g>
+<g fill="#fff" stroke="none"><circle cx="160" cy="569" r="4.800"/><circle cx="210" cy="569" r="4.800"/><circle cx="152" cy="580" r="2.300"/><circle cx="202" cy="580" r="2.300"/></g>
+<g fill="#F2705A" stroke="none"><ellipse cx="139" cy="589" rx="10" ry="6"/><ellipse cx="223" cy="589" rx="10" ry="6"/></g>
+<path d="M164 587Q181 591 198 587Q196 608 181 608Q166 608 164 587Z" fill="#7A2036" stroke-width="4"/>
+<path d="M170 589H192L190 594H172Z" fill="#fff" stroke="none"/>
+<path d="M173 603Q181 596 190 603Q182 607 173 603Z" fill="#FF8D7A" stroke="none"/>
+<!-- punching fist -->
+<path d="M212 632Q232 640 262 624" fill="none" stroke-width="24"/><path d="M212 632Q232 640 262 624" fill="none" stroke="#D9433B" stroke-width="14"/>
+<path d="M235 580Q235 564 246 564Q255 564 255 571Q256 560 264 560Q273 560 273 570Q274 560 282 560Q291 560 291 571Q293 564 300 565Q309 567 309 580V598Q307 621 281 622H262Q236 621 235 598Z" fill="url(#night-market-rumble-skin)" stroke-width="6"/>
+<path d="M255 571V590M273 570V591M291 571V590" fill="none" stroke-width="4"/>
+<path d="M236 586Q246 595 255 589Q264 596 273 590Q282 596 291 589Q300 595 308 586" fill="none" stroke-width="4"/>
+<path d="M240 571q2-3 6-3M260 567q2-2 6-2M278 567q2-2 6-2M296 571q3-1 5 1" fill="none" stroke="#fff" stroke-width="3"/>
+<path d="M234 601Q235 593 247 594L281 598Q294 600 292 608Q289 616 277 615L249 612Q234 611 234 601Z" fill="#FFD9A6" stroke-width="4.500"/>
+<path d="M279 603q7 0 8 5" fill="none" stroke-width="2.500"/>
+<rect x="249" y="616" width="42" height="17" rx="7" fill="#D9433B" stroke-width="4.500" transform="rotate(-6 270 624)"/>
+<path d="M255 622l29-3" fill="none" stroke="#FFD24A" stroke-width="3.500"/>
+</g>
+<!-- impact -->
+<path d="M306 500l5 17 17-8-8 16 17 8-18 3 3 15-13-10-10 10 1-16-16-3 15-8-7-15 13 7Z" fill="url(#night-market-rumble-yel)" stroke-width="3.500"/>
+<path d="M306 564L322 556M310 586H325M307 607L321 615" stroke="#3A2338" stroke-width="8" fill="none"/>
+<path d="M306 564L322 556M310 586H325M307 607L321 615" stroke="#FFF1C4" stroke-width="4" fill="none"/>
+</g>
+</svg>

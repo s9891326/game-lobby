@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" width="400" height="680">
+<defs>
+<linearGradient id="shu-fu-duo-le-body" x1="0" y1="0" x2="1" y2="0.25"><stop offset="0" stop-color="#55C294"/><stop offset=".45" stop-color="#2E9B73"/><stop offset="1" stop-color="#1D7457"/></linearGradient>
+<linearGradient id="shu-fu-duo-le-yel" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#FFEB8A"/><stop offset=".6" stop-color="#FFD23F"/><stop offset="1" stop-color="#EDA526"/></linearGradient>
+<linearGradient id="shu-fu-duo-le-pipe" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#CBE0E6"/><stop offset="1" stop-color="#7F9FAE"/></linearGradient>
+<radialGradient id="shu-fu-duo-le-bub" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".6" stop-color="#E2F7FB"/><stop offset="1" stop-color="#9FD6E6"/></radialGradient>
+<linearGradient id="shu-fu-duo-le-tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAFBFC"/><stop offset="1" stop-color="#9ED8DE"/></linearGradient>
+<clipPath id="shu-fu-duo-le-art"><rect x="66" y="500" width="268" height="138" rx="16"/></clipPath>
+<g id="shu-fu-duo-le-spark"><path d="M0-11Q2-2 11 0Q2 2 0 11Q-2 2-11 0Q-2-2 0-11Z" fill="#FFFFFF" stroke="#3A2338" stroke-width="2" stroke-linejoin="round"/></g>
+</defs>
+<ellipse cx="200" cy="665" rx="180" ry="13" fill="#3A2338" opacity=".25"/>
+
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- pipes behind body -->
+<g stroke-width="5" fill="url(#shu-fu-duo-le-pipe)">
+<path d="M22 640V226Q22 190 58 190H70V212H58Q44 212 44 228V640Z"/>
+<path d="M378 640V296H356V274H362Q378 274 378 258V240Q378 270 378 280V640Z"/>
+<rect x="356" y="200" width="22" height="440" rx="6"/>
+<rect x="16" y="300" width="34" height="18" rx="6"/><rect x="16" y="560" width="34" height="18" rx="6"/>
+<rect x="350" y="360" width="34" height="18" rx="6"/><rect x="350" y="560" width="34" height="18" rx="6"/>
+</g>
+
+<!-- body -->
+<path d="M50 172Q50 150 72 150H328Q350 150 350 172V440H50Z" fill="url(#shu-fu-duo-le-body)" stroke-width="6"/>
+<path d="M40 472H360V646Q360 652 352 652H48Q40 652 40 646Z" fill="url(#shu-fu-duo-le-body)" stroke-width="6"/>
+<path d="M339 182V410M349 492V640" stroke="#17634A" stroke-width="10" fill="none"/>
+<path d="M58 180V404" stroke="#8FE0BA" stroke-width="5" fill="none"/>
+<path d="M49 496V636" stroke="#8FE0BA" stroke-width="5" fill="none"/>
+<!-- feet -->
+<g fill="url(#shu-fu-duo-le-yel)" stroke-width="5"><rect x="52" y="646" width="56" height="18" rx="8"/><rect x="292" y="646" width="56" height="18" rx="8"/></g>
+
+<!-- screen frame -->
+<rect x="54" y="184" width="292" height="227" rx="24" fill="#17634A" stroke-width="5"/>
+<rect x="60" y="188" width="280" height="217" rx="20" fill="url(#shu-fu-duo-le-yel)" stroke-width="3"/>
+<rect x="70" y="200" width="260" height="195" rx="14" fill="#241529" stroke-width="4"/>
+<path d="M84 194H180" stroke="#FFF6C4" stroke-width="4"/>
+
+<!-- faucet on right -->
+<g stroke-width="4" fill="url(#shu-fu-duo-le-pipe)">
+<path d="M352 226H366Q384 226 384 244V260H368V244Q368 240 362 240H352Z"/>
+<rect x="364" y="258" width="22" height="11" rx="4"/>
+<rect x="355" y="210" width="10" height="18"/>
+<rect x="340" y="202" width="40" height="11" rx="5.5" fill="#F2705A"/>
+</g>
+<path d="M376 278Q369 290 376 295Q383 290 376 278Z" fill="#8FDCF0" stroke-width="2.5"/>
+
+<!-- name plate -->
+<rect x="48" y="96" width="304" height="86" rx="28" fill="url(#shu-fu-duo-le-yel)" stroke-width="6"/>
+<rect x="60" y="104" width="280" height="68" rx="20" fill="#FFF6DF" stroke-width="3"/>
+
+<!-- console -->
+<path d="M46 414H354L378 452H22Z" fill="#6FD0A5" stroke-width="6"/>
+<path d="M22 452H378V470Q378 484 362 484H38Q22 484 22 470Z" fill="url(#shu-fu-duo-le-yel)" stroke-width="6"/>
+<path d="M54 421H346" stroke="#B9F2D8" stroke-width="4" fill="none"/>
+<path d="M36 461H364" stroke="#FFF4B0" stroke-width="4" fill="none"/>
+<!-- joystick: scrub brush handle -->
+<ellipse cx="98" cy="439" rx="27" ry="9" fill="#17634A" stroke-width="4"/>
+<path d="M94 438L89 414H101L104 438Z" fill="url(#shu-fu-duo-le-pipe)" stroke-width="3"/>
+<circle cx="93" cy="410" r="17" fill="url(#shu-fu-duo-le-bub)" stroke-width="4"/>
+<circle cx="87" cy="404" r="4" fill="#fff" stroke="none"/>
+<!-- soap buttons -->
+<g stroke-width="3.5">
+<ellipse cx="228" cy="440" rx="19" ry="10" fill="#C2416B"/><ellipse cx="228" cy="434" rx="19" ry="10" fill="#FF8FB1"/>
+<ellipse cx="274" cy="440" rx="19" ry="10" fill="#D38A18"/><ellipse cx="274" cy="434" rx="19" ry="10" fill="#FFD23F"/>
+<ellipse cx="320" cy="440" rx="19" ry="10" fill="#2D7FA8"/><ellipse cx="320" cy="434" rx="19" ry="10" fill="#6FCBEA"/>
+</g>
+<g stroke="#fff" stroke-width="3" fill="none"><path d="M217 432Q220 429 225 428"/><path d="M263 432Q266 429 271 428"/><path d="M309 432Q312 429 317 428"/></g>
+<rect x="142" y="430" width="48" height="15" rx="7.5" fill="#fff" stroke-width="3"/>
+<circle cx="154" cy="437.500" r="3.500" fill="#2E9B73" stroke="none"/><circle cx="166" cy="437.500" r="3.500" fill="#2E9B73" stroke="none"/><circle cx="178" cy="437.500" r="3.500" fill="#2E9B73" stroke="none"/>
+
+<!-- front illustration -->
+<rect x="56" y="490" width="288" height="158" rx="24" fill="url(#shu-fu-duo-le-yel)" stroke-width="5"/>
+<rect x="66" y="500" width="268" height="138" rx="16" fill="url(#shu-fu-duo-le-tile)" stroke-width="4"/>
+</g>
+<g clip-path="url(#shu-fu-duo-le-art)">
+<g stroke="#FFFFFF" stroke-width="3" fill="none"><path d="M66 534H334M66 570H334M66 606H334M102 500V638M138 500V638M174 500V638M210 500V638M246 500V638M282 500V638M318 500V638"/></g>
+<!-- dirty patch at right -->
+<path d="M344 494H276Q290 512 272 528Q292 538 280 556Q266 576 288 590Q272 612 292 620Q290 638 300 646H344Z" fill="#B7A06A" stroke="#8C7442" stroke-width="5"/>
+<path d="M304 540q5-8 0-15M320 556q5-8 0-15" fill="none" stroke="#6F8A3E" stroke-width="3.500" stroke-linecap="round"/>
+<g fill="#8C7442"><path d="M300 520q14-10 22 2q12 4 3 14q-6 12-18 4q-15 1-7-20Z"/><circle cx="316" cy="586" r="12"/><circle cx="302" cy="602" r="6"/><circle cx="288" cy="545" r="5"/><circle cx="322" cy="622" r="8"/><circle cx="292" cy="510" r="4"/></g>
+<!-- shine sweep -->
+<path d="M66 566L130 500H156L66 592Z" fill="#fff" opacity=".8"/><path d="M66 610L174 500H184L66 620Z" fill="#fff" opacity=".8"/>
+<path d="M66 626Q120 612 200 624T334 620V640H66Z" fill="#fff"/>
+</g>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- mascot sponge -->
+<g transform="rotate(-7 176 570)">
+<path d="M146 620q-4 14-16 13M200 620q4 12 17 10" fill="none" stroke-width="7"/>
+<rect x="124" y="518" width="104" height="104" rx="28" fill="url(#shu-fu-duo-le-yel)" stroke-width="5.5"/>
+<path d="M126 543V538Q130 518 152 518H200Q226 520 226 546Q214 556 202 546Q190 536 176 546Q162 556 150 546Q138 538 126 543Z" fill="#3FB287" stroke-width="4"/>
+<path d="M140 529Q146 524 158 524" stroke="#A8EDCF" stroke-width="4" fill="none"/>
+<g fill="#E9A92C" stroke="none"><ellipse cx="141" cy="601" rx="6" ry="8"/><circle cx="214" cy="603" r="5"/><circle cx="163" cy="611" r="4"/><circle cx="217" cy="565" r="3.500"/><circle cx="134" cy="562" r="3"/></g>
+<g fill="#3A2338" stroke="none"><ellipse cx="157" cy="574" rx="9" ry="12"/><ellipse cx="195" cy="574" rx="9" ry="12"/></g>
+<g fill="#fff" stroke="none"><circle cx="160" cy="569" r="4"/><circle cx="198" cy="569" r="4"/><circle cx="154" cy="580" r="2"/><circle cx="192" cy="580" r="2"/></g>
+<g fill="#FF8D7A" stroke="none"><ellipse cx="143" cy="590" rx="9" ry="6"/><ellipse cx="209" cy="590" rx="9" ry="6"/></g>
+<path d="M164 589Q176 608 188 589Z" fill="#A82B4E" stroke-width="3.500"/>
+<path d="M171 597Q176 593 181 597Q176 601 171 597Z" fill="#FF8D7A" stroke="none"/>
+</g>
+<!-- arm and brush -->
+<path d="M222 586Q240 592 250 572" fill="none" stroke-width="13"/>
+<path d="M222 586Q240 592 250 572" fill="none" stroke="#FFD23F" stroke-width="5"/>
+<g transform="rotate(24 262 558)">
+<rect x="236" y="540" width="56" height="21" rx="10" fill="#FF8FB1" stroke-width="4.500"/>
+<path d="M243 547H275" stroke="#FFD0DF" stroke-width="4" fill="none"/>
+<path d="M240 561H288L291 580H237Z" fill="#fff" stroke-width="3.500"/>
+<path d="M250 563L248 579M261 563V579M272 563L274 579" stroke="#9FD6E6" stroke-width="3" fill="none"/>
+</g>
+<circle cx="249" cy="573" r="10" fill="#FFD23F" stroke-width="4"/>
+<!-- foam -->
+<g fill="url(#shu-fu-duo-le-bub)" stroke-width="2.500">
+<circle cx="264" cy="594" r="12"/><circle cx="282" cy="584" r="9"/><circle cx="249" cy="602" r="8"/><circle cx="286" cy="566" r="5"/>
+<circle cx="86" cy="628" r="16"/><circle cx="108" cy="634" r="12"/><circle cx="70" cy="616" r="9"/><circle cx="126" cy="636" r="8"/><circle cx="312" cy="636" r="10"/><circle cx="230" cy="633" r="9"/>
+<circle cx="97" cy="566" r="7"/><circle cx="111" cy="586" r="4"/>
+</g>
+<use href="#shu-fu-duo-le-spark" x="94" y="528"/><use href="#shu-fu-duo-le-spark" transform="translate(114 550) scale(.6)"/><use href="#shu-fu-duo-le-spark" transform="translate(247 521) scale(.9)"/>
+
+<!-- topper bubbles -->
+<g fill="url(#shu-fu-duo-le-bub)" stroke-width="5">
+<circle cx="86" cy="80" r="26"/><circle cx="314" cy="78" r="28"/><circle cx="120" cy="56" r="32"/><circle cx="280" cy="52" r="34"/><circle cx="152" cy="80" r="25"/><circle cx="248" cy="82" r="25"/>
+<circle cx="56" cy="92" r="15"/><circle cx="345" cy="94" r="16"/>
+<circle cx="62" cy="48" r="11" stroke-width="3.500"/><circle cx="342" cy="36" r="14" stroke-width="3.500"/><circle cx="322" cy="14" r="7" stroke-width="3"/><circle cx="90" cy="20" r="8" stroke-width="3"/>
+</g>
+<g stroke="#fff" stroke-width="5" fill="none"><path d="M103 48Q108 36 120 33"/><path d="M262 42Q268 30 280 27"/><path d="M70 76Q73 68 80 65"/><path d="M298 70Q302 61 310 58"/></g>
+<!-- topper sponge -->
+<g transform="rotate(5 200 58)">
+<rect x="150" y="14" width="100" height="84" rx="24" fill="url(#shu-fu-duo-le-yel)" stroke-width="6"/>
+<path d="M152 36Q154 14 176 14H224Q247 15 248 36Q236 46 224 37Q212 28 200 37Q188 46 176 37Q164 29 152 36Z" fill="#3FB287" stroke-width="4"/>
+<path d="M164 24Q170 20 182 20" stroke="#A8EDCF" stroke-width="4" fill="none"/>
+<g fill="#E9A92C" stroke="none"><ellipse cx="164" cy="82" rx="5" ry="6"/><circle cx="237" cy="80" r="4.500"/><circle cx="240" cy="52" r="3"/><circle cx="211" cy="89" r="3"/></g>
+<path d="M170 61Q178 50 186 61M214 61Q222 50 230 61" fill="none" stroke-width="5"/>
+<g fill="#FF8D7A" stroke="none"><ellipse cx="167" cy="70" rx="8" ry="5"/><ellipse cx="233" cy="70" rx="8" ry="5"/></g>
+<path d="M188 66Q200 86 212 66Z" fill="#A82B4E" stroke-width="3.500"/>
+</g>
+<g fill="url(#shu-fu-duo-le-bub)" stroke-width="3.500"><circle cx="152" cy="96" r="12"/><circle cx="171" cy="101" r="8"/><circle cx="244" cy="97" r="13"/><circle cx="226" cy="102" r="7"/></g>
+<use href="#shu-fu-duo-le-spark" x="262" y="14"/><use href="#shu-fu-duo-le-spark" transform="translate(135 22) scale(.7)"/>
+<use href="#shu-fu-duo-le-spark" transform="translate(345 170) scale(.8)"/>
+<!-- rubber duck on the pipe -->
+<path d="M15 172Q12 190 34 191Q56 192 58 172Q58 163 50 170Q45 173 40 171Q48 162 43 152Q36 142 25 148Q17 153 20 163L10 166Q10 174 22 172Z" fill="url(#shu-fu-duo-le-yel)" stroke-width="4"/>
+<path d="M20 163Q8 162 9 168Q12 174 23 171Z" fill="#F2705A" stroke-width="3"/>
+<circle cx="28" cy="158" r="3.500" fill="#3A2338" stroke="none"/><circle cx="29" cy="157" r="1.300" fill="#fff" stroke="none"/>
+<path d="M32 178q10 7 18-1" fill="none" stroke-width="3"/>
+<!-- bubbles on console/body corners -->
+<g fill="url(#shu-fu-duo-le-bub)" stroke-width="3"><circle cx="45" cy="404" r="14"/><circle cx="62" cy="412" r="8"/><circle cx="34" cy="388" r="6"/></g>
+</g>
+</svg>

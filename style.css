@@ -1,10 +1,11 @@
+/* 一棟透天厝的剖面：天空與屋頂（header）、每排機台一層樓（#hall）、馬路（footer）。
+   美術規格與機台的對位座標在 docs/ART.md。 */
 :root {
-  --wall: #FFC93C;
-  --skirting: #F2F6FF;
-  --ink: #1D2459;
-  --cabinet: 220px;
-  --row: 536px;     /* 一排的高度：牆＋地毯，整排重複 */
-  --carpet: 104px;
+  --ink: #3A2338;
+  --cream: #FFF6DF;
+  --cabinet: 232px;
+  --row: 580px;                              /* 一層樓的高度，等於 room.svg 的顯示高度 */
+  --stand: calc(var(--row) * .815);          /* 機台站的位置 */
 }
 * { box-sizing: border-box; }
 body {
@@ -12,13 +13,42 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: var(--ink) url(carpet.svg);
+  background: #5B4B9A;
   color: var(--ink);
-  font: 500 16px/1.5 "Chiron GoRound TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font: 500 15px/1.4 "Chiron GoRound TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
 }
-header { background: var(--wall); padding: 36px 24px 20px; text-align: center; }
-h1 { margin: 0; font-size: clamp(44px, 8vw, 84px); font-weight: 900; line-height: 1.1; letter-spacing: .06em; text-indent: .06em; }
-header p { margin: 8px 0 0; font-size: 18px; }
+
+header {
+  --roof: 270px;
+  height: var(--roof);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  background: url(art/roof.svg) center bottom / auto var(--roof) repeat-x;
+}
+h1 {
+  container-type: inline-size;
+  position: relative;
+  width: min(640px, 94vw);
+  aspect-ratio: 720 / 230;
+  margin: 0;
+  background: url(art/sign.svg) center / 100% 100% no-repeat;
+}
+h1 span {
+  position: absolute;
+  inset: 21.7% 15.3% 28.3%;
+  display: grid;
+  place-items: center;
+  color: #FFF1C4;
+  font-size: 14.2cqw;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: .08em;
+  text-indent: .08em;
+  white-space: nowrap;
+  text-shadow: 0 .05em 0 #7A1C2C, 0 .1em 0 var(--ink);
+}
+
 #hall {
   margin: 0;
   padding: 0 16px;
@@ -26,90 +56,82 @@ header p { margin: 8px 0 0; font-size: 18px; }
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  column-gap: 22px;
-  background: repeating-linear-gradient(
-    var(--wall) 0 calc(var(--row) - var(--carpet) - 12px),
-    var(--skirting) 0 calc(var(--row) - var(--carpet)),
-    transparent 0 var(--row));
+  column-gap: 12px;
+  background: url(art/room.svg) center top / auto var(--row);
 }
-#hall li { width: var(--cabinet); height: var(--row); padding-bottom: 40px; display: flex; }
-
-.cabinet {
+#hall li { width: var(--cabinet); height: var(--row); }
+#hall a {
   position: relative;
-  align-self: flex-end;
-  width: 100%;
-  height: 454px;
-  display: flex;
-  flex-direction: column;
-  border: 4px solid var(--ink);
-  border-radius: 16px 16px 4px 4px;
-  background: var(--paint);
-  color: #fff;
+  display: block;
+  height: 100%;
+  color: inherit;
   text-decoration: none;
-  transition: transform .15s;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
 }
-/* 機台站在地毯上的影子 */
-.cabinet::after {
-  content: "";
+.cabinet {
+  container-type: inline-size;
   position: absolute;
-  z-index: -1;
-  inset: auto -10px -14px;
-  height: 24px;
-  border-radius: 50%;
-  background: #0D1236;
+  left: 0;
+  bottom: calc(var(--row) - var(--stand));
+  width: 100%;
+  aspect-ratio: 400 / 680;
+  background: center / 100% 100% no-repeat;
+  transform-origin: 50% 97%;
+  transition: transform .18s cubic-bezier(.3, 1.6, .6, 1);
 }
-#hall { position: relative; z-index: 0; }
-.marquee {
-  margin: 8px 8px 0;
-  padding: 8px 0;
-  border: 3px solid var(--ink);
-  border-radius: 8px;
-  background: #fff;
-  color: var(--paint);
-  font-size: 28px;
+.name {
+  position: absolute;
+  inset: 15.3% 15% 74.7%;
+  display: grid;
+  place-items: center;
+  font-size: 12.4cqw;
   font-weight: 900;
-  line-height: 1.2;
-  text-align: center;
+  line-height: 1;
   white-space: nowrap;
 }
-.screen { margin: 10px 8px 0; padding: 10px; border-radius: 6px; background: var(--ink); }
-.screen img { display: block; width: 100%; height: auto; border-radius: 6px; filter: brightness(.94); transition: filter .15s; }
-.panel {
-  margin: 12px -10px 0;
-  padding: 0 24px;
-  height: 46px;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  border: 4px solid var(--ink);
-  border-radius: 8px;
-  background: #E3E9F7;
+.cover {
+  position: absolute;
+  left: 17.5%;
+  top: 29.41%;
+  width: 65%;
+  height: 28.68%;
+  border-radius: 3.5cqw;
+  object-fit: cover;
 }
-.panel i { border: 3px solid var(--ink); border-radius: 50%; }
-.stick { width: 24px; height: 24px; margin-right: auto; background: #FF5A47; transition: transform .15s; }
-.key { width: 18px; height: 18px; background: var(--wall); }
-.key:last-child { background: #3EC6B8; }
-.front { flex: 1; padding: 12px 14px 14px; display: flex; flex-direction: column; justify-content: space-between; }
-.players { align-self: flex-start; padding: 2px 10px; border-radius: 4px; background: var(--ink); font-size: 15px; }
+.info {
+  position: absolute;
+  top: calc(var(--stand) + 6px);
+  left: 8px;
+  right: 8px;
+  padding: 5px 6px 6px;
+  border: 2.5px solid var(--ink);
+  border-radius: 8px;
+  background: var(--cream);
+  text-align: center;
+  word-break: keep-all;      /* 只在標點斷行 */
+  overflow-wrap: anywhere;
+}
+.players { display: block; margin-top: 2px; font-weight: 900; }
 
-.cabinet:hover, .cabinet:focus-visible { transform: translateY(-6px); }
-.cabinet:hover img, .cabinet:focus-visible img { filter: none; }
-.cabinet:hover .stick, .cabinet:focus-visible .stick { transform: translateX(7px); }
-.cabinet:active { transform: none; }
-.cabinet:focus-visible { outline: 4px solid #fff; outline-offset: 4px; }
+#hall a:hover .cabinet, #hall a:focus-visible .cabinet { transform: scale(1.05); }
+#hall a:hover, #hall a:focus-visible { z-index: 1; }
+#hall a:active .cabinet { transform: scale(.98); }
+#hall a:focus-visible .info { outline: 4px solid #D9433B; outline-offset: 2px; }
+
+footer {
+  flex: 1;
+  min-height: 150px;
+  background: #4A3A56 url(art/street.svg) center top / auto 150px repeat-x;
+}
 
 @media (max-width: 520px) {
-  :root { --cabinet: calc(50% - 9px); --row: 436px; --carpet: 84px; }
-  header { padding: 28px 16px 12px; }
-  #hall { padding: 0 14px; column-gap: 18px; }
-  #hall li { padding-bottom: 32px; }
-  .cabinet { height: 376px; }
-  .marquee { margin: 6px 6px 0; font-size: clamp(20px, 6vw, 26px); }
-  .screen { margin: 8px 6px 0; padding: 6px; }
-  .panel { margin: 10px -7px 0; padding: 0 12px; gap: 6px; }
-  .front { padding: 10px; }
-  .about { font-size: 15px; }
+  :root { --cabinet: calc(50% - 4px); --row: 462px; }
+  body { font-size: 14px; }
+  header { --roof: 190px; }
+  footer { background-position-x: calc(50vw - 1115px); }  /* 讓狗留在畫面裡 */
+  #hall { padding: 0 8px; column-gap: 8px; }
+  .info { left: 2px; right: 2px; top: calc(var(--stand) + 1px); padding: 3px 4px 4px; }
 }
-/* 很窄的手機：一排一台 */
-@media (max-width: 339px) { :root { --cabinet: 220px; --row: 536px; } .cabinet { height: 454px; } }
-@media (prefers-reduced-motion: reduce) { .cabinet, .stick, .screen img { transition: none; } }
+@media (max-width: 339px) { :root { --cabinet: 232px; --row: 580px; } }
+@media (prefers-reduced-motion: reduce) { .cabinet { transition: none; } }
