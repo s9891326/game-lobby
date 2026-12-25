@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" width="400" height="680">
+<defs>
+<linearGradient id="ban-zhuo-red" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#FA6A61"/><stop offset=".45" stop-color="#E5383B"/><stop offset="1" stop-color="#AE2435"/></linearGradient>
+<linearGradient id="ban-zhuo-blue" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#63A0F5"/><stop offset=".45" stop-color="#2F6FDE"/><stop offset="1" stop-color="#1F4A9E"/></linearGradient>
+<linearGradient id="ban-zhuo-white" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F0DFC8"/></linearGradient>
+<linearGradient id="ban-zhuo-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4F8FB"/><stop offset=".5" stop-color="#C3D0DB"/><stop offset="1" stop-color="#8697A8"/></linearGradient>
+<linearGradient id="ban-zhuo-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3AC70"/><stop offset=".55" stop-color="#C08450"/><stop offset="1" stop-color="#8F5634"/></linearGradient>
+<linearGradient id="ban-zhuo-bamboo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE3A0"/><stop offset=".55" stop-color="#E7B457"/><stop offset="1" stop-color="#B57C2E"/></linearGradient>
+<linearGradient id="ban-zhuo-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FC4FF"/><stop offset=".55" stop-color="#FFE3B0"/><stop offset="1" stop-color="#FFC27A"/></linearGradient>
+<radialGradient id="ban-zhuo-skin" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#FFE8C6"/><stop offset="1" stop-color="#F3B684"/></radialGradient>
+<clipPath id="ban-zhuo-art"><rect x="62" y="496" width="276" height="144" rx="15"/></clipPath>
+</defs>
+<ellipse cx="200" cy="665" rx="184" ry="13" fill="#3A2338" opacity=".25"/>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- tent poles -->
+<g fill="url(#ban-zhuo-steel)" stroke-width="4"><rect x="30" y="84" width="14" height="568" rx="5"/><rect x="356" y="84" width="14" height="568" rx="5"/></g>
+<g fill="url(#ban-zhuo-red)" stroke-width="4"><rect x="20" y="646" width="34" height="18" rx="6"/><rect x="346" y="646" width="34" height="18" rx="6"/></g>
+<!-- upper body -->
+<path d="M48 96H352V440H48Z" fill="url(#ban-zhuo-blue)" stroke-width="6"/>
+<path d="M58 190V404" stroke="#8FBBF8" stroke-width="4" fill="none"/>
+<!-- lower body -->
+<path d="M46 474H354V640Q354 650 344 650H56Q46 650 46 640Z" fill="url(#ban-zhuo-red)" stroke-width="6"/>
+<g fill="url(#ban-zhuo-wood)" stroke-width="5"><rect x="80" y="648" width="34" height="16" rx="5"/><rect x="286" y="648" width="34" height="16" rx="5"/></g>
+
+<!-- screen frame -->
+<rect x="54" y="184" width="292" height="227" rx="24" fill="url(#ban-zhuo-red)" stroke-width="5"/>
+<rect x="62" y="192" width="276" height="211" rx="19" fill="url(#ban-zhuo-white)" stroke-width="3"/>
+<rect x="70" y="200" width="260" height="195" rx="14" fill="#241529" stroke-width="4"/>
+
+<!-- name plate -->
+<rect x="47" y="95" width="306" height="87" rx="19" fill="url(#ban-zhuo-red)" stroke-width="6"/>
+<rect x="60" y="104" width="280" height="68" rx="13" fill="#FFF6DF" stroke-width="3"/>
+
+<!-- tent roof: two peaks -->
+<path d="M14 72Q70 62 112 20Q150 60 200 60Q250 60 288 20Q330 62 386 72V80H14Z" fill="url(#ban-zhuo-white)" stroke-width="6"/>
+<g stroke-width="3.500">
+<path d="M112 20Q84 50 46 66V80H78Q84 48 112 20Z" fill="url(#ban-zhuo-red)"/>
+<path d="M112 20Q108 48 108 80H140Q134 48 112 20Z" fill="url(#ban-zhuo-blue)"/>
+<path d="M112 20Q140 52 170 58V80H184L182 59Q146 54 112 20Z" fill="url(#ban-zhuo-red)"/>
+<path d="M288 20Q260 52 230 58V80H216L218 59Q254 54 288 20Z" fill="url(#ban-zhuo-red)"/>
+<path d="M288 20Q266 48 260 80H292Q292 48 288 20Z" fill="url(#ban-zhuo-blue)"/>
+<path d="M288 20Q316 48 322 80H354V66Q316 50 288 20Z" fill="url(#ban-zhuo-red)"/>
+</g>
+<path d="M28 71Q60 64 88 45M234 62Q250 56 266 44" stroke="#fff" stroke-width="3.500" fill="none" opacity=".8"/>
+<!-- flags -->
+<path d="M112 20V5M288 20V5" stroke-width="4" fill="none"/>
+<path d="M114 5L144 11L114 19Z" fill="#FFD978" stroke-width="3"/><path d="M286 5L256 11L286 19Z" fill="#FFD978" stroke-width="3"/>
+<g fill="#FFD978" stroke-width="3.500"><circle cx="112" cy="21" r="6"/><circle cx="288" cy="21" r="6"/></g>
+<!-- centre emblem: wok with flame -->
+<path d="M200 17Q214 30 207 40Q222 34 220 24Q238 44 222 58H178Q162 44 180 22Q180 36 191 40Q184 28 200 17Z" fill="#FF9B3D" stroke-width="4"/>
+<path d="M200 34Q212 46 205 55H194Q188 46 200 34Z" fill="#FFE27A" stroke="none"/>
+<path d="M160 52H240Q234 82 200 82Q166 82 160 52Z" fill="#5B4A68" stroke-width="5"/>
+<path d="M160 56Q146 52 148 64Q152 70 164 66M240 56Q254 52 252 64Q248 70 236 66" fill="none" stroke-width="5"/>
+<path d="M170 58Q174 70 186 75" fill="none" stroke="#A593B5" stroke-width="4"/>
+<!-- pennant valance -->
+<g stroke-width="4.500">
+<path d="M14 79H61L37.500 101Z" fill="#E5383B"/><path d="M61 79H108L84.500 101Z" fill="#FFF6DF"/><path d="M108 79H155L131.500 101Z" fill="#2F6FDE"/>
+<path d="M245 79H292L268.500 101Z" fill="#2F6FDE"/><path d="M292 79H339L315.500 101Z" fill="#FFF6DF"/><path d="M339 79H386L362.500 101Z" fill="#E5383B"/>
+<path d="M155 79H200L177.500 99Z" fill="#E5383B"/><path d="M200 79H245L222.500 99Z" fill="#E5383B"/>
+</g>
+<!-- bulb string -->
+<path d="M16 80Q38 98 61 82Q84 100 108 82Q131 100 155 82Q178 100 200 84Q222 100 245 82Q269 100 292 82Q315 100 339 82Q362 98 384 80" fill="none" stroke-width="2.500"/>
+<g fill="#FFD978" stroke-width="3"><circle cx="61" cy="91" r="6.500"/><circle cx="108" cy="92" r="6.500"/><circle cx="155" cy="92" r="6.500"/><circle cx="200" cy="93" r="6.500"/><circle cx="245" cy="92" r="6.500"/><circle cx="292" cy="92" r="6.500"/><circle cx="339" cy="91" r="6.500"/></g>
+<g fill="#fff" stroke="none"><circle cx="59" cy="89" r="2"/><circle cx="106" cy="90" r="2"/><circle cx="153" cy="90" r="2"/><circle cx="198" cy="91" r="2"/><circle cx="243" cy="90" r="2"/><circle cx="290" cy="90" r="2"/><circle cx="337" cy="89" r="2"/></g>
+
+<!-- left side: ladle and spatula -->
+<path d="M34 196H52" stroke-width="5" fill="none"/>
+<path d="M33 204V280" stroke-width="11" fill="none"/><path d="M33 204V280" stroke="#D5E0EA" stroke-width="4" fill="none"/>
+<path d="M16 278H50Q48 304 33 304Q18 304 16 278Z" fill="url(#ban-zhuo-steel)" stroke-width="4.500"/>
+<path d="M37 314V366" stroke-width="12" fill="none"/><path d="M37 314V366" stroke="#CB8C58" stroke-width="5" fill="none"/>
+<path d="M27 364H47L52 398Q37 406 22 398Z" fill="url(#ban-zhuo-steel)" stroke-width="4.500"/>
+<path d="M32 376V388M42 376V388" stroke-width="3" fill="none"/>
+<!-- right side: garlic and chilies -->
+<path d="M366 192V370" stroke="#C08450" stroke-width="4" fill="none"/>
+<g fill="url(#ban-zhuo-white)" stroke-width="4"><path d="M365 202q-2 10-14 17q-4 20 14 20t14-20q-12-7-14-17Z"/><path d="M367 242q-2 10-14 17q-4 20 14 20t14-20q-12-7-14-17Z"/></g>
+<path d="M359 220q-4 8 1 15M361 260q-4 8 1 15" stroke="#C9AFC0" stroke-width="2.500" fill="none"/>
+<g fill="url(#ban-zhuo-red)" stroke-width="4"><path d="M364 290q-24 16-10 58q2-24 18-34q10-12-8-24Z"/><path d="M368 294q26 14 12 62q-4-26-18-36q-8-14 6-26Z"/><path d="M366 320q-16 22 4 62q10-32 4-52Z"/></g>
+<path d="M366 291v-9" stroke="#4FA04E" stroke-width="8" fill="none"/>
+<path d="M356 308q-6 9-4 19M376 312q6 8 5 19" stroke="#FF9A8C" stroke-width="3" fill="none"/>
+
+<!-- console counter -->
+<path d="M44 414H356L382 452H18Z" fill="url(#ban-zhuo-wood)" stroke-width="6"/>
+<path d="M54 421H346" stroke="#F4CD97" stroke-width="4" fill="none"/>
+<path d="M18 452H382V468Q382 484 366 484H34Q18 484 18 468Z" fill="url(#ban-zhuo-red)" stroke-width="6"/>
+<path d="M22 455H378V462Q364 474 350 462Q336 474 322 462Q308 474 294 462Q280 474 266 462Q252 474 238 462Q224 474 210 462Q196 474 182 462Q168 474 154 462Q140 474 126 462Q112 474 98 462Q84 474 70 462Q56 474 42 462Q32 472 22 462Z" fill="#FFF6DF" stroke-width="3"/>
+<!-- joystick: ladle -->
+<ellipse cx="90" cy="440" rx="28" ry="9" fill="#6E3F27" stroke-width="4"/>
+<path d="M91 439L83 408" stroke-width="11" fill="none"/><path d="M91 439L83 408" stroke="#E3EBF2" stroke-width="4" fill="none"/>
+<circle cx="81" cy="405" r="16" fill="url(#ban-zhuo-red)" stroke-width="4.500"/><path d="M72 399q4-6 11-6" stroke="#FFD3CC" stroke-width="4" fill="none"/>
+<!-- chopping board, scallion, cleaver -->
+<path d="M134 427H204L212 448H128Z" fill="#FFE3AE" stroke-width="4"/>
+<path d="M140 441L170 433" stroke-width="10" fill="none"/><path d="M140 441L170 433" stroke="#8CCB62" stroke-width="4" fill="none"/>
+<path d="M172 424L199 430L194 443L168 436Z" fill="url(#ban-zhuo-steel)" stroke-width="3.500"/><path d="M198 434L216 438" stroke-width="8" fill="none"/>
+<!-- buttons -->
+<g stroke-width="3.500">
+<ellipse cx="246" cy="440" rx="18" ry="10" fill="#A82B36"/><ellipse cx="246" cy="433" rx="18" ry="10" fill="#F2605A"/>
+<ellipse cx="288" cy="440" rx="18" ry="10" fill="#1F4A9E"/><ellipse cx="288" cy="433" rx="18" ry="10" fill="#5B97F2"/>
+<ellipse cx="330" cy="440" rx="18" ry="10" fill="#C77B1C"/><ellipse cx="330" cy="433" rx="18" ry="10" fill="#FFD24A"/>
+</g>
+<path d="M236 431q3-4 9-4M278 431q3-4 9-4M320 431q3-4 9-4" stroke="#fff" stroke-width="3" fill="none"/>
+
+<!-- front illustration frame -->
+<rect x="54" y="488" width="292" height="160" rx="22" fill="url(#ban-zhuo-white)" stroke-width="5"/>
+<rect x="62" y="496" width="276" height="144" rx="15" fill="url(#ban-zhuo-bg)" stroke-width="4"/>
+</g>
+<g clip-path="url(#ban-zhuo-art)" stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- distant tent and lights -->
+<g stroke="none" opacity=".55"><path d="M62 530L96 512L130 530ZM262 530L304 510L346 530Z" fill="#E86A5E"/></g>
+<path d="M62 505Q100 524 138 507Q200 530 262 507Q300 524 338 505" fill="none" stroke="#A8627A" stroke-width="2"/>
+<g fill="#FFF1C4" stroke="#C9822F" stroke-width="2"><circle cx="82" cy="513" r="4.500"/><circle cx="112" cy="515" r="4.500"/><circle cx="168" cy="516" r="4.500"/><circle cx="232" cy="516" r="4.500"/><circle cx="288" cy="515" r="4.500"/><circle cx="318" cy="513" r="4.500"/></g>
+<g transform="translate(0 -6)">
+<!-- big red round table -->
+<path d="M52 612Q200 596 348 612V650H52Z" fill="url(#ban-zhuo-red)" stroke-width="5"/>
+<ellipse cx="200" cy="611" rx="150" ry="11" fill="#FF7468" stroke-width="4"/>
+<path d="M80 624q-3 10-6 18M128 628l-2 16M184 628v16M238 628l2 16M290 626l4 16M322 624l6 16" stroke="#AE2435" stroke-width="4" fill="none"/>
+<path d="M90 608Q130 603 170 603" stroke="#FFC0B8" stroke-width="3" fill="none"/>
+<!-- steamers -->
+<g stroke-width="4" fill="url(#ban-zhuo-bamboo)">
+<path d="M218 590H306V606Q262 620 218 606Z"/><path d="M218 570H306V588Q262 601 218 588Z"/>
+<ellipse cx="262" cy="570" rx="44" ry="10"/><path d="M228 566Q262 532 296 566Q262 576 228 566Z"/>
+</g>
+<path d="M232 563Q262 552 292 563M244 552Q262 546 280 552" stroke="#B57C2E" stroke-width="3" fill="none"/>
+<rect x="254" y="538" width="16" height="12" rx="5" fill="#C08450" stroke-width="3.500"/>
+<path d="M230 579v9M246 582v10M278 582v10M294 579v9M230 598v9M262 603v9M294 598v9" stroke="#B57C2E" stroke-width="3.500" fill="none"/>
+<g fill="none"><path d="M226 548q-12-10-1-20t-3-20M262 530q-10-9 0-17t0-13M298 548q12-10 1-20t3-20" stroke-width="10"/><path d="M226 548q-12-10-1-20t-3-20M262 530q-10-9 0-17t0-13M298 548q12-10 1-20t3-20" stroke="#fff" stroke-width="5"/></g>
+<!-- dishes -->
+<g stroke-width="3.500">
+<ellipse cx="322" cy="609" rx="18" ry="7" fill="#FFF6DF"/><path d="M311 607q11-18 22 0q-11 5-22 0Z" fill="#8CCB62"/>
+</g>
+</g>
+<g transform="translate(132 642) scale(1.07) translate(-127 -642)">
+<g fill="#3A2338" stroke-width="3"><ellipse cx="111" cy="635" rx="15" ry="7"/><ellipse cx="151" cy="635" rx="15" ry="7"/></g>
+<!-- chef -->
+<g stroke-width="4.500">
+<!-- belly -->
+<path d="M112 634Q70 628 80 598Q90 570 131 570Q176 570 184 598Q192 628 150 634Z" fill="url(#ban-zhuo-white)"/>
+<path d="M104 590Q131 602 158 590L164 626Q131 642 98 626Z" fill="url(#ban-zhuo-red)"/>
+<path d="M116 611H146V620Q131 630 116 620Z" fill="#C42E3C" stroke-width="3"/>
+<!-- arm with spatula -->
+<path d="M92 588Q72 596 74 574" fill="none" stroke-width="20"/><path d="M92 588Q72 596 74 574" fill="none" stroke="#FFF6DF" stroke-width="11"/>
+<path d="M75 570L84 536" fill="none" stroke-width="9"/><path d="M75 570L84 536" fill="none" stroke="#CB8C58" stroke-width="3"/>
+<path d="M74 520L98 524L92 541L76 537Z" fill="url(#ban-zhuo-steel)" stroke-width="3.500"/>
+<circle cx="74" cy="571" r="10" fill="url(#ban-zhuo-skin)"/>
+<!-- arm thumbs up -->
+<path d="M168 590Q188 598 190 582" fill="none" stroke-width="20"/><path d="M168 590Q188 598 190 582" fill="none" stroke="#FFF6DF" stroke-width="11"/>
+<path d="M186 578V566Q192 560 195 568V574Q205 574 201 586Q192 593 183 585Z" fill="url(#ban-zhuo-skin)" stroke-width="3.500"/>
+<!-- head -->
+<ellipse cx="131" cy="559" rx="33" ry="28" fill="url(#ban-zhuo-skin)"/>
+<!-- hat -->
+<path d="M108 538Q90 534 95 520Q100 508 114 512Q117 498 133 500Q149 498 151 512Q167 508 170 521Q171 535 154 538V546H108Z" fill="url(#ban-zhuo-white)"/>
+<path d="M110 534H152M119 518v10M143 518v10" stroke="#D8C4B8" stroke-width="3" fill="none"/>
+</g>
+<g fill="#3A2338" stroke="none"><ellipse cx="119" cy="557" rx="4.500" ry="6"/><ellipse cx="143" cy="557" rx="4.500" ry="6"/></g>
+<g fill="#fff" stroke="none"><circle cx="120.500" cy="554.500" r="2"/><circle cx="144.500" cy="554.500" r="2"/></g>
+<g fill="#F2705A" stroke="none" opacity=".8"><ellipse cx="107" cy="568" rx="7" ry="4.500"/><ellipse cx="155" cy="568" rx="7" ry="4.500"/></g>
+<path d="M131 569Q124 562 112 567Q108 570 104 565Q106 580 119 577Q128 576 131 572Q134 576 143 577Q156 580 158 565Q154 570 150 567Q138 562 131 569Z" fill="#4A2C3A" stroke-width="2.500"/>
+<path d="M123 579Q131 589 139 579Z" fill="#8E2430" stroke-width="2.500"/>
+</g>
+</g>
+</svg>

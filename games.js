@@ -12,4 +12,8 @@ export const games = [
     about: '企鵝警長甩套索，收服敵人學能力。', players: '1 人' },
   { id: 'bu-he-bu-san', name: '不合不散', url: '../bu-he-bu-san/', color: '#B81F4B',
     about: '全桌偷偷作答，答案一樣才上菜。', players: '2–12 人連線' },
+  { id: 'ban-zhuo-da-zuo-zhan', name: '辦桌大作戰', url: '../ban-zhuo-da-zuo-zhan/', color: '#C22531',
+    about: '切菜下鍋端上桌，停電淹水也要出菜。', players: '1–4 人連線' },
+  { id: 'mo-ban-gong-che', name: '末班公車', url: '../mo-ban-gong-che/', color: '#35584A',
+    about: '開門之前，先看他有沒有影子。', players: '1 人' },
 ];

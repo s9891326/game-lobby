@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" width="400" height="680">
+<defs>
+<linearGradient id="mo-ban-green" x1="0" y1="0" x2="1" y2="0.35"><stop offset="0" stop-color="#86B795"/><stop offset=".45" stop-color="#5F8F6B"/><stop offset="1" stop-color="#35584A"/></linearGradient>
+<linearGradient id="mo-ban-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A7360"/><stop offset="1" stop-color="#27423A"/></linearGradient>
+<linearGradient id="mo-ban-cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF6DF"/><stop offset="1" stop-color="#D9CBA4"/></linearGradient>
+<linearGradient id="mo-ban-chrome" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFDFF"/><stop offset=".45" stop-color="#C5D2D6"/><stop offset="1" stop-color="#7C8C94"/></linearGradient>
+<linearGradient id="mo-ban-lamp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".55" stop-color="#FFD26A"/><stop offset="1" stop-color="#F2B14A"/></linearGradient>
+<linearGradient id="mo-ban-night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E2134"/><stop offset=".65" stop-color="#16324A"/><stop offset="1" stop-color="#2C5668"/></linearGradient>
+<linearGradient id="mo-ban-cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE8A8" stop-opacity=".75"/><stop offset="1" stop-color="#F2B14A" stop-opacity=".25"/></linearGradient>
+<radialGradient id="mo-ban-head" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".4" stop-color="#FFE9A0"/><stop offset="1" stop-color="#E39A32"/></radialGradient>
+<radialGradient id="mo-ban-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF1C4" stop-opacity=".95"/><stop offset="1" stop-color="#F2B14A" stop-opacity="0"/></radialGradient>
+<clipPath id="mo-ban-art"><rect x="86" y="496" width="228" height="134" rx="14"/></clipPath>
+</defs>
+<ellipse cx="200" cy="665" rx="180" ry="13" fill="#3A2338" opacity=".25"/>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- tyres -->
+<g fill="#3B3444" stroke-width="5"><rect x="52" y="624" width="52" height="40" rx="12"/><rect x="296" y="624" width="52" height="40" rx="12"/></g>
+<path d="M66 646v13M80 648v13M310 648v13M324 646v13" stroke="#6E647A" stroke-width="4" fill="none"/>
+<!-- bus shell -->
+<path d="M40 112Q40 42 108 38Q200 26 292 38Q360 42 360 112V440H40Z" fill="url(#mo-ban-green)" stroke-width="6"/>
+<path d="M50 180V402M56 80Q70 52 116 48" stroke="#A9D3B4" stroke-width="4.500" fill="none"/>
+<path d="M36 474H364V626Q364 642 348 642H52Q36 642 36 626Z" fill="url(#mo-ban-green)" stroke-width="6"/>
+<path d="M39 482H361V492H39Z" fill="url(#mo-ban-cream)" stroke-width="3"/>
+
+<!-- roof brow -->
+<path d="M46 90Q200 56 354 90" fill="none" stroke-width="12"/><path d="M46 90Q200 56 354 90" fill="none" stroke="#FFF6DF" stroke-width="6"/>
+<!-- blank light box -->
+<path d="M122 14H278Q290 14 290 26V54Q290 62 278 62H122Q110 62 110 54V26Q110 14 122 14Z" fill="url(#mo-ban-chrome)" stroke-width="5"/>
+<rect x="120" y="22" width="160" height="32" rx="8" fill="url(#mo-ban-lamp)" stroke-width="3.500"/>
+<path d="M128 29H178" stroke="#fff" stroke-width="4" fill="none"/>
+<path d="M132 14V8H268V14" fill="none" stroke-width="5"/>
+<path d="M102 24L90 18M101 40H86M298 24L310 18M299 40H314" stroke="#F2B14A" stroke-width="4" fill="none"/>
+<!-- roof marker lamps -->
+<g stroke-width="4" fill="url(#mo-ban-head)"><ellipse cx="72" cy="63" rx="11" ry="9"/><ellipse cx="328" cy="63" rx="11" ry="9"/></g>
+<g fill="#D9433B" stroke-width="3"><circle cx="102" cy="68" r="6"/><circle cx="298" cy="68" r="6"/></g>
+<!-- black cat on the roof -->
+<path d="M341 45Q362 46 359 28Q358 20 366 18" fill="none" stroke-width="7"/>
+<path d="M314 45Q312 30 320 24L318 9L327 16Q332 14 337 16L346 9L344 25Q350 32 346 47Q330 50 314 45Z" fill="#3A2338" stroke-width="3"/>
+<g fill="#FFD978" stroke="none"><ellipse cx="326" cy="26" rx="3.500" ry="4.500"/><ellipse cx="339" cy="26" rx="3.500" ry="4.500"/></g>
+<!-- will-o-wisp -->
+<path d="M58 12Q74 26 68 36Q60 46 49 39Q42 30 52 24Q52 30 58 30Q54 22 58 12Z" fill="#A8E8D8" stroke-width="3"/>
+<g fill="#3A2338" stroke="none"><circle cx="55" cy="35" r="2"/><circle cx="63" cy="35" r="2"/></g>
+
+<!-- side mirrors -->
+<path d="M46 196Q24 190 26 222M354 196Q376 190 374 222" fill="none" stroke-width="10"/><path d="M46 196Q24 190 26 222M354 196Q376 190 374 222" fill="none" stroke="#C5D2D6" stroke-width="4"/>
+<g fill="url(#mo-ban-dark)" stroke-width="5"><rect x="14" y="218" width="32" height="66" rx="13"/><rect x="354" y="218" width="32" height="66" rx="13"/></g>
+<g fill="#9FC6D6" stroke-width="3"><rect x="20" y="226" width="20" height="50" rx="9"/><rect x="360" y="226" width="20" height="50" rx="9"/></g>
+<path d="M25 250l10-16M365 250l10-16" stroke="#fff" stroke-width="3.500" fill="none"/>
+
+<!-- windshield frame -->
+<rect x="54" y="184" width="292" height="227" rx="28" fill="url(#mo-ban-chrome)" stroke-width="5"/>
+<rect x="63" y="193" width="274" height="209" rx="20" fill="#35584A" stroke-width="3"/>
+<rect x="70" y="200" width="260" height="195" rx="14" fill="#241529" stroke-width="4"/>
+<g fill="#7C8C94" stroke-width="2"><circle cx="59" cy="230" r="3"/><circle cx="59" cy="300" r="3"/><circle cx="59" cy="370" r="3"/><circle cx="341" cy="230" r="3"/><circle cx="341" cy="300" r="3"/><circle cx="341" cy="370" r="3"/></g>
+
+<!-- destination board (name plate) -->
+<rect x="48" y="95" width="304" height="86" rx="18" fill="url(#mo-ban-dark)" stroke-width="6"/>
+<rect x="60" y="104" width="280" height="68" rx="12" fill="#FFF6DF" stroke-width="3"/>
+<g fill="#F2B14A" stroke-width="2"><circle cx="54" cy="120" r="3.500"/><circle cx="54" cy="156" r="3.500"/><circle cx="346" cy="120" r="3.500"/><circle cx="346" cy="156" r="3.500"/></g>
+
+<!-- dashboard console -->
+<path d="M44 414H356L380 452H20Z" fill="url(#mo-ban-dark)" stroke-width="6"/>
+<path d="M54 421H346" stroke="#7FAE8E" stroke-width="4" fill="none"/>
+<path d="M20 452H380V468Q380 484 364 484H36Q20 484 20 468Z" fill="url(#mo-ban-cream)" stroke-width="6"/>
+<path d="M30 468H370" stroke="#D9433B" stroke-width="6" fill="none"/>
+<!-- joystick: gear lever -->
+<path d="M70 440Q74 424 92 424Q110 424 114 440Q92 452 70 440Z" fill="#3B3444" stroke-width="4"/>
+<path d="M93 435L84 406" stroke-width="11" fill="none"/><path d="M93 435L84 406" stroke="#E3EBF2" stroke-width="4" fill="none"/>
+<circle cx="82" cy="403" r="16" fill="url(#mo-ban-head)" stroke-width="4.500"/><path d="M73 398q4-6 10-6" stroke="#fff" stroke-width="4" fill="none"/>
+<!-- steering wheel -->
+<ellipse cx="180" cy="435" rx="42" ry="15" fill="none" stroke-width="13"/><ellipse cx="180" cy="435" rx="42" ry="15" fill="none" stroke="#C08450" stroke-width="5"/>
+<path d="M140 435H220M180 436V448" stroke-width="7" fill="none"/>
+<ellipse cx="180" cy="435" rx="13" ry="7" fill="#F2B14A" stroke-width="3.500"/>
+<!-- stop buttons -->
+<g stroke-width="3.500">
+<ellipse cx="260" cy="440" rx="18" ry="10" fill="#A82B36"/><ellipse cx="260" cy="433" rx="18" ry="10" fill="#EE5340"/>
+<ellipse cx="300" cy="440" rx="18" ry="10" fill="#C77B1C"/><ellipse cx="300" cy="433" rx="18" ry="10" fill="#FFC85A"/>
+<ellipse cx="340" cy="442" rx="15" ry="9" fill="#35584A"/><ellipse cx="340" cy="436" rx="15" ry="9" fill="#A8E8D8"/>
+</g>
+<path d="M250 431q3-4 9-4M290 431q3-4 9-4M331 434q3-4 8-4" stroke="#fff" stroke-width="3" fill="none"/>
+
+<!-- headlights -->
+<g stroke-width="5" fill="url(#mo-ban-chrome)"><circle cx="58" cy="558" r="21"/><circle cx="342" cy="558" r="21"/></g>
+<g stroke-width="3.500" fill="url(#mo-ban-head)"><circle cx="58" cy="558" r="13.500"/><circle cx="342" cy="558" r="13.500"/></g>
+<g fill="#F2B14A" stroke-width="3.500"><rect x="46" y="590" width="24" height="14" rx="7"/><rect x="330" y="590" width="24" height="14" rx="7"/></g>
+<path d="M46 512h24M46 522h24M330 512h24M330 522h24" stroke="#35584A" stroke-width="4.500" fill="none"/>
+<!-- bumper -->
+<rect x="28" y="632" width="344" height="20" rx="10" fill="url(#mo-ban-chrome)" stroke-width="5"/>
+<rect x="170" y="634" width="60" height="16" rx="4" fill="#FFF6DF" stroke-width="3"/>
+
+<!-- front illustration frame -->
+<rect x="78" y="498" width="244" height="132" rx="20" fill="url(#mo-ban-cream)" stroke="none"/>
+<rect x="79" y="493" width="242" height="139" rx="20" fill="url(#mo-ban-cream)" stroke-width="5"/>
+<rect x="86" y="498" width="228" height="128" rx="14" fill="url(#mo-ban-night)" stroke-width="4"/>
+</g>
+<g clip-path="url(#mo-ban-art)" stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- moon, stars, hills -->
+<path d="M112 508a14 14 0 1 0 14 21a12 12 0 0 1-14-21Z" fill="#FFF1C4" stroke="none"/>
+<g fill="#FFF1C4" stroke="none"><circle cx="146" cy="510" r="2"/><circle cx="96" cy="544" r="1.500"/><circle cx="290" cy="508" r="2"/><circle cx="268" cy="528" r="1.500"/><circle cx="170" cy="503" r="1.500"/></g>
+<path d="M86 574Q116 548 146 568Q180 546 214 572Q262 540 314 566V626H86Z" fill="#1F4256" stroke="none"/>
+<!-- distant bus headlights -->
+<circle cx="108" cy="570" r="17" fill="url(#mo-ban-glow)" stroke="none"/><circle cx="134" cy="570" r="17" fill="url(#mo-ban-glow)" stroke="none"/>
+<g fill="#FFF6DF" stroke="none"><circle cx="108" cy="570" r="5"/><circle cx="134" cy="570" r="5"/></g>
+<!-- ground and light pool -->
+<path d="M86 594H314V626H86Z" fill="#3E5A63" stroke="none"/>
+<path d="M86 594H314" stroke="#6E8C8A" stroke-width="2.500" fill="none"/>
+<path d="M206 514L130 616Q214 636 304 616L232 514Z" fill="url(#mo-ban-cone)" stroke="none"/>
+<ellipse cx="214" cy="613" rx="112" ry="15" fill="#F6CE7A" stroke="none"/>
+<!-- street lamp -->
+<path d="M304 606V520Q304 505 288 505H228" fill="none" stroke-width="10"/><path d="M304 606V520Q304 505 288 505H228" fill="none" stroke="#8FA8A8" stroke-width="3.500"/>
+<circle cx="219" cy="515" r="22" fill="url(#mo-ban-glow)" stroke="none"/>
+<path d="M205 516Q205 501 219 501T233 516Z" fill="#35584A" stroke-width="3.500"/><ellipse cx="219" cy="517" rx="10" ry="5" fill="#FFF1C4" stroke-width="2.500"/>
+<g transform="translate(214 618) scale(1.1) translate(-214 -614)">
+<!-- long shadows of the two living people -->
+<path d="M154 608L94 618Q94 630 116 628L182 613ZM260 608L318 617Q318 630 294 628L234 613Z" fill="#4A4258" stroke="none"/>
+<!-- student with backpack -->
+<g stroke-width="3.500">
+<path d="M160 598v11M175 598v11" stroke-width="8" fill="none"/>
+<rect x="146" y="568" width="16" height="27" rx="7" fill="#D9433B"/>
+<path d="M153 600Q153 566 168 566Q183 566 183 600Z" fill="#4F7FB8"/>
+<circle cx="168" cy="553" r="17" fill="#F6C99A"/>
+<path d="M151 552Q150 532 170 535Q188 537 185 556Q176 542 168 545Q160 551 151 552Z" fill="#4A2C3A"/>
+</g>
+<g fill="#3A2338" stroke="none"><circle cx="166" cy="556" r="2.800"/><circle cx="178" cy="556" r="2.800"/></g>
+<path d="M170 564q3-2 6 0" fill="none" stroke-width="2.200"/>
+<!-- uncle with briefcase -->
+<g stroke-width="3.500">
+<path d="M250 598v11M264 598v11" stroke-width="8" fill="none"/>
+<path d="M240 600Q238 564 257 564Q276 564 274 600Z" fill="#8A7391"/>
+<circle cx="257" cy="551" r="16" fill="#F2BF92"/>
+<path d="M240 544Q244 529 258 530Q273 530 275 545Z" fill="#C08450"/>
+<path d="M236 545H278" stroke-width="5" fill="none"/>
+<rect x="268" y="588" width="18" height="14" rx="3" fill="#7A4630"/>
+</g>
+<g fill="#3A2338" stroke="none"><circle cx="251" cy="553" r="2.800"/><circle cx="262" cy="553" r="2.800"/></g>
+<path d="M249 561h11" fill="none" stroke-width="2.200"/>
+<!-- the one without a shadow -->
+<g stroke-width="3.500">
+<path d="M200 600Q203 564 214 562Q226 564 231 600Q224 594 220 602Q215 594 210 602Q206 594 200 600Z" fill="#F4FBFA"/>
+<path d="M194 571Q188 534 213 531Q239 533 235 575Q228 580 226 566L202 564Q201 576 194 571Z" fill="#2B2140"/>
+<ellipse cx="214" cy="553" rx="14" ry="15" fill="#D8F1EC"/>
+<path d="M199 552Q200 536 214 537Q228 537 230 553Q222 550 219 543Q211 552 199 552Z" fill="#2B2140" stroke-width="2.500"/>
+</g>
+<g fill="#3A2338" stroke="none"><ellipse cx="209" cy="556" rx="3.200" ry="4.200"/><ellipse cx="221" cy="556" rx="3.200" ry="4.200"/></g>
+<g fill="#fff" stroke="none"><circle cx="210" cy="554.500" r="1.300"/><circle cx="222" cy="554.500" r="1.300"/></g>
+<g fill="#F29AA0" stroke="none"><ellipse cx="204" cy="562" rx="3.500" ry="2"/><ellipse cx="226" cy="562" rx="3.500" ry="2"/></g>
+<path d="M212 563q3 3 6 0" fill="none" stroke-width="2"/>
+</g>
+<!-- bus stop sign -->
+<path d="M298 560V612" stroke-width="7" fill="none"/><circle cx="298" cy="552" r="11" fill="#F2B14A" stroke-width="3.500"/><circle cx="298" cy="552" r="5" fill="#FFF6DF" stroke-width="2"/>
+</g>
+</svg>
