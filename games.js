@@ -16,4 +16,6 @@ export const games = [
     about: '切菜下鍋端上桌，停電淹水也要出菜。', players: '1–4 人連線' },
   { id: 'mo-ban-gong-che', name: '末班公車', url: '../mo-ban-gong-che/', color: '#35584A',
     about: '開門之前，先看他有沒有影子。', players: '1 人' },
+  { id: 'swordspire', name: '劍塔紀元', url: '../swordspire/', color: '#8A5410',
+    about: '挑把武器上塔，一關一關往上打。', players: '1–6 人連線' },
 ];

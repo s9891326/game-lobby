@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 680" width="400" height="680">
+<defs>
+<linearGradient id="swordspire-stone" x1="0" y1="0" x2="1" y2="0.35"><stop offset="0" stop-color="#A9A6C4"/><stop offset=".45" stop-color="#77739A"/><stop offset="1" stop-color="#4A466B"/></linearGradient>
+<linearGradient id="swordspire-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".5" stop-color="#EBC06A"/><stop offset="1" stop-color="#B07A2C"/></linearGradient>
+<linearGradient id="swordspire-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#CFDAE6"/><stop offset=".52" stop-color="#97A7BC"/><stop offset="1" stop-color="#76869E"/></linearGradient>
+<linearGradient id="swordspire-roof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2705A"/><stop offset=".5" stop-color="#D9433B"/><stop offset="1" stop-color="#A82B36"/></linearGradient>
+<linearGradient id="swordspire-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B2455"/><stop offset=".6" stop-color="#6A4C8E"/><stop offset="1" stop-color="#E58A78"/></linearGradient>
+<clipPath id="swordspire-art"><rect x="62" y="498" width="276" height="134" rx="14"/></clipPath>
+</defs>
+<ellipse cx="200" cy="665" rx="180" ry="13" fill="#3A2338" opacity=".25"/>
+<g stroke="#3A2338" stroke-linecap="round" stroke-linejoin="round">
+<!-- feet -->
+<g fill="#4A466B" stroke-width="5"><rect x="46" y="636" width="66" height="28" rx="8"/><rect x="288" y="636" width="66" height="28" rx="8"/></g>
+<!-- body -->
+<path d="M40 92H360V440H40Z" fill="url(#swordspire-stone)" stroke-width="6"/>
+<path d="M36 474H364V644H36Z" fill="url(#swordspire-stone)" stroke-width="6"/>
+<path d="M50 100V430M46 484V630" stroke="#C9C7DE" stroke-width="4.500" fill="none"/>
+<path d="M40 140H60M340 190H360M40 250H62M338 300H360M40 350H62M338 400H360M62 196H46M354 244H340" stroke-width="3" fill="none"/>
+<!-- battlements -->
+<path d="M30 104V62H70V76H104V62H144V76H160V104ZM240 104V76H256V62H296V76H330V62H370V104Z" fill="url(#swordspire-stone)" stroke-width="5"/>
+<path d="M28 90H372V104H28Z" fill="url(#swordspire-gold)" stroke-width="4"/>
+<!-- central spire -->
+<path d="M160 92V52H240V92Z" fill="url(#swordspire-stone)" stroke-width="5"/>
+<path d="M148 56L200 14L252 56Z" fill="url(#swordspire-roof)" stroke-width="5"/>
+<path d="M189 92V74Q189 62 200 62Q211 62 211 74V92Z" fill="#FFD978" stroke-width="3.500"/>
+<path d="M200 14V7" stroke-width="4" fill="none"/>
+<path d="M203 8L230 14L203 22Z" fill="url(#swordspire-gold)" stroke-width="3"/>
+<!-- swords on the parapet -->
+<g stroke-width="3.500">
+<g transform="rotate(-24 110 58)"><path d="M104 62V18L110 7L116 18V62Z" fill="url(#swordspire-steel)"/><path d="M92 62H128V71H92Z" fill="url(#swordspire-gold)"/><path d="M105 71H115V88H105Z" fill="#7A4630"/></g>
+<g transform="rotate(24 290 58)"><path d="M284 62V18L290 7L296 18V62Z" fill="url(#swordspire-steel)"/><path d="M272 62H308V71H272Z" fill="url(#swordspire-gold)"/><path d="M285 71H295V88H285Z" fill="#7A4630"/></g>
+</g>
+<!-- name plate -->
+<rect x="50" y="104" width="300" height="72" rx="14" fill="url(#swordspire-gold)" stroke-width="5"/>
+<rect x="60" y="111" width="280" height="58" rx="10" fill="#FFF6DF" stroke-width="3"/>
+<!-- screen frame -->
+<rect x="56" y="186" width="288" height="223" rx="22" fill="#4A466B" stroke-width="5"/>
+<rect x="70" y="200" width="260" height="195" rx="14" fill="#241529" stroke-width="4"/>
+<g fill="url(#swordspire-gold)" stroke-width="2.500"><circle cx="64" cy="194" r="5"/><circle cx="336" cy="194" r="5"/><circle cx="64" cy="401" r="5"/><circle cx="336" cy="401" r="5"/></g>
+<!-- console -->
+<path d="M40 418H360L386 462H14Z" fill="#CB8C58" stroke-width="5"/>
+<path d="M14 462H386V474Q386 482 378 482H22Q14 482 14 474Z" fill="#7A4630" stroke-width="5"/>
+<path d="M52 425H200" stroke="#EDB783" stroke-width="3.500" fill="none"/>
+<!-- sword joystick -->
+<ellipse cx="96" cy="452" rx="28" ry="9" fill="#4A466B" stroke-width="3.500"/>
+<path d="M91 450V426H101V450Z" fill="#7A4630" stroke-width="3"/>
+<path d="M78 420H114V430H78Z" fill="url(#swordspire-gold)" stroke-width="3.500"/>
+<circle cx="96" cy="414" r="8" fill="#D9433B" stroke-width="3.500"/>
+<!-- buttons -->
+<g stroke-width="3.500"><ellipse cx="238" cy="450" rx="17" ry="10" fill="#D9433B"/><ellipse cx="286" cy="440" rx="17" ry="10" fill="#EBC06A"/><ellipse cx="334" cy="450" rx="17" ry="10" fill="#4FA08A"/></g>
+<path d="M230 446H241M278 436H289M326 446H337" stroke="#fff" stroke-width="3" fill="none"/>
+<!-- front art: the tower and the grey wolf -->
+<rect x="62" y="498" width="276" height="134" rx="14" fill="url(#swordspire-sky)" stroke="none"/>
+<g clip-path="url(#swordspire-art)">
+<circle cx="103" cy="534" r="20" fill="#FFF1C4" stroke="none"/>
+<circle cx="112" cy="528" r="18" fill="#3A2C66" stroke="none"/>
+<g fill="#FFF1C4" stroke="none"><circle cx="146" cy="515" r="2.500"/><circle cx="172" cy="544" r="2"/><circle cx="312" cy="520" r="2.500"/><circle cx="76" cy="575" r="2"/></g>
+<!-- tower -->
+<g stroke-width="3.500">
+<path d="M242 640L252 558H306L316 640Z" fill="url(#swordspire-stone)"/>
+<path d="M254 560L259 528H299L304 560Z" fill="url(#swordspire-stone)"/>
+<path d="M248 555H310V564H248ZM253 525H305V533H253Z" fill="url(#swordspire-gold)"/>
+<path d="M261 525L279 498L297 525Z" fill="url(#swordspire-roof)"/>
+<g fill="#FFD978" stroke-width="2.500"><path d="M274 552V542Q279 535 284 542V552Z"/><path d="M262 592V580Q268 573 274 580V592Z"/><path d="M284 618V606Q290 599 296 606V618Z"/></g>
+</g>
+<path d="M55 632Q110 590 170 610Q220 626 250 610Q300 596 345 620V640H55Z" fill="#35796B" stroke-width="4"/>
+<!-- wolf -->
+<g stroke-width="4">
+<path d="M94 604Q72 600 70 576Q86 588 104 588Z" fill="#8C8AA6"/>
+<path d="M96 626Q86 592 112 580Q134 570 156 576L162 552L174 568L188 556L190 576Q204 584 214 594L212 604L192 606Q182 616 166 614L162 628H148L146 612Q130 616 120 610L116 628Z" fill="#B4B2C8"/>
+<path d="M118 586Q136 578 152 582" stroke="#E4E3F0" stroke-width="4" fill="none"/>
+<path d="M170 586L180 590" stroke-width="5" fill="none"/>
+<circle cx="212" cy="596" r="4" fill="#3A2338" stroke="none"/>
+<path d="M192 604L197 610L201 604" fill="#fff" stroke-width="2.500"/>
+</g>
+</g>
+<rect x="62" y="498" width="276" height="134" rx="14" fill="none" stroke-width="5"/>
+</g>
+</svg>
